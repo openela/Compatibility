@@ -1,0 +1,478 @@
+<abi-corpus-group version='2.4' architecture='elf-amd-x86_64'>
+  <abi-corpus version='2.4' path='libpamc.so.0' architecture='elf-amd-x86_64' soname='libpamc.so.0'>
+    <elf-needed>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pamc_converse' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pamc_disable' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pamc_end' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pamc_list_agents' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pamc_load' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pamc_start' version='LIBPAMC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__ctype_b_loc' version='GLIBC_2.3' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__errno_location' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__printf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__sprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_exit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='calloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='closedir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dup2' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='execle' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='exit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fork' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getenv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='opendir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pipe' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='read' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='readdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stat' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strlen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='waitpid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='write' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+    <abi-instr address-size='64' path='&lt;artificial&gt;-1b9' comp-dir-path='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc' language='LANG_C11'>
+      <array-type-def dimensions='1' type-id='type-id-1' size-in-bits='192' hash='9904ddbe9e0e1da6' id='type-id-2'>
+        <subrange length='3' lower-bound='0' upper-bound='2' type-id='type-id-3' size-in-bits='64' is-anonymous='yes' hash='30d99d19f0f4b2ea' id='type-id-4'/>
+      </array-type-def>
+      <type-decl name='char' size-in-bits='8' hash='65b2d157027b431a' id='type-id-5'/>
+      <array-type-def dimensions='1' type-id='type-id-5' size-in-bits='2048' hash='b1acd4e4c2ca8eab' id='type-id-6'>
+        <subrange length='256' lower-bound='0' upper-bound='255' type-id='type-id-3' size-in-bits='64' is-anonymous='yes' hash='5cb16198282e86c6' id='type-id-7'/>
+      </array-type-def>
+      <type-decl name='int' size-in-bits='32' hash='09d17c08f594edc7' id='type-id-8'/>
+      <type-decl name='long int' size-in-bits='64' hash='b119fe0931d2ee10#2' id='type-id-9'/>
+      <class-decl name='dirent' is-struct='yes' visibility='default' size-in-bits='2240' filepath='/usr/include/bits/dirent.h' line='22' column='1' hash='f8f1acd4a88a2190' id='type-id-10'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='d_ino' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/dirent.h' line='25' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='d_off' type-id='type-id-12' visibility='default' filepath='/usr/include/bits/dirent.h' line='26' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='d_reclen' type-id='type-id-13' visibility='default' filepath='/usr/include/bits/dirent.h' line='31' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='144'>
+          <var-decl name='d_type' type-id='type-id-14' visibility='default' filepath='/usr/include/bits/dirent.h' line='32' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='152'>
+          <var-decl name='d_name' type-id='type-id-6' visibility='default' filepath='/usr/include/bits/dirent.h' line='33' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='pamc_agent_s' is-struct='yes' visibility='default' size-in-bits='320' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='43' column='1' hash='60a30177ac7c00e9' id='type-id-15'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='id' type-id='type-id-16' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='44' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='id_length' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='45' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='next' type-id='type-id-17' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='46' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='writer' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='47' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='224'>
+          <var-decl name='reader' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='48' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='pid' type-id='type-id-18' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='49' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='pamc_blocked_s' is-struct='yes' visibility='default' size-in-bits='128' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='38' column='1' hash='8f10b6b0488aa6d6' id='type-id-19'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='id' type-id='type-id-16' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='39' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='next' type-id='type-id-20' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='40' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='pamc_handle_s' is-struct='yes' visibility='default' size-in-bits='384' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='28' column='1' hash='a703195b5eec4b0f' id='type-id-21'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='current' type-id='type-id-17' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='29' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='chain' type-id='type-id-17' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='30' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='blocked_agents' type-id='type-id-20' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='31' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='max_path' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='32' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='agent_paths' type-id='type-id-22' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='33' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='combined_status' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='34' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='352'>
+          <var-decl name='highest_fd_to_close' type-id='type-id-8' visibility='default' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/libpamc.h' line='35' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='stat' is-struct='yes' visibility='default' size-in-bits='1152' filepath='/usr/include/bits/struct_stat.h' line='26' column='1' hash='4f24305487cf2e09' id='type-id-23'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='st_dev' type-id='type-id-24' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='31' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='st_ino' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='36' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='st_nlink' type-id='type-id-25' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='44' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='st_mode' type-id='type-id-26' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='45' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='224'>
+          <var-decl name='st_uid' type-id='type-id-27' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='47' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='st_gid' type-id='type-id-28' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='48' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='288'>
+          <var-decl name='__pad0' type-id='type-id-8' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='50' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='st_rdev' type-id='type-id-24' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='52' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='st_size' type-id='type-id-12' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='57' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='st_blksize' type-id='type-id-29' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='61' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='512'>
+          <var-decl name='st_blocks' type-id='type-id-30' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='63' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='st_atim' type-id='type-id-31' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='74' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='st_mtim' type-id='type-id-31' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='75' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='832'>
+          <var-decl name='st_ctim' type-id='type-id-31' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='76' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='960'>
+          <var-decl name='__glibc_reserved' type-id='type-id-2' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='89' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='timespec' is-struct='yes' visibility='default' size-in-bits='128' filepath='/usr/include/bits/types/struct_timespec.h' line='11' column='1' hash='7451f9a3207df4f1' id='type-id-31'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='tv_sec' type-id='type-id-32' visibility='default' filepath='/usr/include/bits/types/struct_timespec.h' line='16' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='tv_nsec' type-id='type-id-1' visibility='default' filepath='/usr/include/bits/types/struct_timespec.h' line='21' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='__anonymous_struct__' is-struct='yes' visibility='default' size-in-bits='64' is-anonymous='yes' filepath='include/security/pam_client.h' line='27' column='1' hash='5caf4d0e753bed98' id='type-id-33'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='length' type-id='type-id-34' visibility='default' filepath='include/security/pam_client.h' line='27' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='control' type-id='type-id-35' visibility='default' filepath='include/security/pam_client.h' line='27' column='1'/>
+        </data-member>
+      </class-decl>
+      <typedef-decl name='__blkcnt_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='180' column='1' hash='b119fe0931d2ee10' id='type-id-30'/>
+      <typedef-decl name='__blksize_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='175' column='1' hash='b119fe0931d2ee10' id='type-id-29'/>
+      <typedef-decl name='__dev_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/include/bits/types.h' line='145' column='1' hash='8fdc5eea2983a729' id='type-id-24'/>
+      <typedef-decl name='__gid_t' type-id='type-id-36' size-in-bits='32' filepath='/usr/include/bits/types.h' line='147' column='1' hash='e66b43f97c38e87a' id='type-id-28'/>
+      <typedef-decl name='__ino_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/include/bits/types.h' line='148' column='1' hash='8fdc5eea2983a729' id='type-id-11'/>
+      <typedef-decl name='__mode_t' type-id='type-id-36' size-in-bits='32' filepath='/usr/include/bits/types.h' line='150' column='1' hash='e66b43f97c38e87a' id='type-id-26'/>
+      <typedef-decl name='__nlink_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/include/bits/types.h' line='151' column='1' hash='8fdc5eea2983a729' id='type-id-25'/>
+      <typedef-decl name='__off_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='152' column='1' hash='b119fe0931d2ee10' id='type-id-12'/>
+      <typedef-decl name='__pid_t' type-id='type-id-8' size-in-bits='32' filepath='/usr/include/bits/types.h' line='154' column='1' hash='09d17c08f594edc7' id='type-id-37'/>
+      <typedef-decl name='__ssize_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='194' column='1' hash='b119fe0931d2ee10' id='type-id-38'/>
+      <typedef-decl name='__syscall_slong_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='197' column='1' hash='b119fe0931d2ee10' id='type-id-1'/>
+      <typedef-decl name='__time_t' type-id='type-id-9' size-in-bits='64' filepath='/usr/include/bits/types.h' line='160' column='1' hash='b119fe0931d2ee10' id='type-id-32'/>
+      <typedef-decl name='__uid_t' type-id='type-id-36' size-in-bits='32' filepath='/usr/include/bits/types.h' line='146' column='1' hash='e66b43f97c38e87a' id='type-id-27'/>
+      <typedef-decl name='__uint32_t' type-id='type-id-36' size-in-bits='32' filepath='/usr/include/bits/types.h' line='42' column='1' hash='e66b43f97c38e87a' id='type-id-39'/>
+      <typedef-decl name='__uint8_t' type-id='type-id-14' size-in-bits='8' filepath='/usr/include/bits/types.h' line='38' column='1' hash='6ebac62b3366db68' id='type-id-40'/>
+      <typedef-decl name='pamc_bp_t' type-id='type-id-41' size-in-bits='64' filepath='include/security/pam_client.h' line='27' column='1' hash='dd499d74aef8a9d9' id='type-id-42'/>
+      <typedef-decl name='pamc_handle_t' type-id='type-id-43' size-in-bits='64' filepath='include/security/pam_client.h' line='24' column='1' hash='1934dc03c0cb151c' id='type-id-44'/>
+      <typedef-decl name='pid_t' type-id='type-id-37' size-in-bits='32' filepath='/usr/include/unistd.h' line='260' column='1' hash='09d17c08f594edc7' id='type-id-18'/>
+      <typedef-decl name='size_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/lib/gcc/x86_64-redhat-linux/11/include/stddef.h' line='209' column='1' hash='8fdc5eea2983a729' id='type-id-45'/>
+      <typedef-decl name='ssize_t' type-id='type-id-38' size-in-bits='64' filepath='/usr/include/unistd.h' line='220' column='1' hash='b119fe0931d2ee10' id='type-id-46'/>
+      <typedef-decl name='uint32_t' type-id='type-id-39' size-in-bits='32' filepath='/usr/include/bits/stdint-uintn.h' line='26' column='1' hash='e66b43f97c38e87a' id='type-id-34'/>
+      <typedef-decl name='uint8_t' type-id='type-id-40' size-in-bits='8' filepath='/usr/include/bits/stdint-uintn.h' line='24' column='1' hash='6ebac62b3366db68' id='type-id-35'/>
+      <type-decl name='unsigned char' size-in-bits='8' hash='6ebac62b3366db68' id='type-id-14'/>
+      <type-decl name='unsigned int' size-in-bits='32' hash='e66b43f97c38e87a' id='type-id-36'/>
+      <type-decl name='unsigned long int' size-in-bits='64' hash='8fdc5eea2983a729#2' id='type-id-3'/>
+      <type-decl name='unsigned short int' size-in-bits='16' hash='d7723bb93a30b11d#3' id='type-id-13'/>
+      <pointer-type-def type-id='type-id-5' size-in-bits='64' hash='e533f42d1dd4942c' id='type-id-16'/>
+      <pointer-type-def type-id='type-id-16' size-in-bits='64' hash='a93039fe023ed77b' id='type-id-22'/>
+      <qualified-type-def type-id='type-id-5' const='yes' hash='3e50fd33f9bb78d9' id='type-id-47'/>
+      <pointer-type-def type-id='type-id-47' size-in-bits='64' hash='c44743f354f6a443' id='type-id-48'/>
+      <qualified-type-def type-id='type-id-48' restrict='yes' hash='b7d5472019e79b5f' id='type-id-49'/>
+      <qualified-type-def type-id='type-id-13' const='yes' hash='8f60dd2f0b8834b6' id='type-id-50'/>
+      <pointer-type-def type-id='type-id-50' size-in-bits='64' hash='7da4750c0c4a7ea5' id='type-id-51'/>
+      <pointer-type-def type-id='type-id-51' size-in-bits='64' hash='fd89690d624a6590' id='type-id-52'/>
+      <pointer-type-def type-id='type-id-10' size-in-bits='64' hash='1ce54f87b39780f9' id='type-id-53'/>
+      <pointer-type-def type-id='type-id-8' size-in-bits='64' hash='3fd83b2c14ae2f2f' id='type-id-54'/>
+      <pointer-type-def type-id='type-id-15' size-in-bits='64' hash='a7bdef85de1a0608' id='type-id-17'/>
+      <pointer-type-def type-id='type-id-19' size-in-bits='64' hash='bf50f02821c74f15' id='type-id-20'/>
+      <pointer-type-def type-id='type-id-42' size-in-bits='64' hash='3be129a87aed2122' id='type-id-55'/>
+      <pointer-type-def type-id='type-id-21' size-in-bits='64' hash='1934dc03c0cb151c' id='type-id-43'/>
+      <pointer-type-def type-id='type-id-44' size-in-bits='64' hash='7717c1cec02f7180' id='type-id-56'/>
+      <pointer-type-def type-id='type-id-23' size-in-bits='64' hash='925ad1338878bb49' id='type-id-57'/>
+      <qualified-type-def type-id='type-id-57' restrict='yes' hash='625d51349de39d13' id='type-id-58'/>
+      <pointer-type-def type-id='type-id-33' size-in-bits='64' hash='dd499d74aef8a9d9' id='type-id-41'/>
+      <pointer-type-def type-id='type-id-59' size-in-bits='64' id='type-id-60'/>
+      <function-decl name='__builtin___sprintf_chk' mangled-name='__sprintf_chk' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='__sprintf_chk' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-61'/>
+      </function-decl>
+      <function-decl name='__builtin_memcpy' mangled-name='memcpy' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='memcpy' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-61'/>
+      </function-decl>
+      <function-decl name='__builtin_memset' mangled-name='memset' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='memset' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-61'/>
+      </function-decl>
+      <class-decl name='__dirstream' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-62'/>
+      <typedef-decl name='DIR' type-id='type-id-62' filepath='/usr/include/dirent.h' line='127' column='1' id='type-id-59'/>
+      <function-decl name='pamc_start' mangled-name='pamc_start' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_client.c' line='32' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_start@@LIBPAMC_1.0' hash='1297580eee4135d5'>
+        <return type-id='type-id-44'/>
+      </function-decl>
+      <function-decl name='pamc_end' mangled-name='pamc_end' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_client.c' line='164' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_end@@LIBPAMC_1.0' hash='d9a3f58a93514a7b'>
+        <parameter type-id='type-id-56' name='pch_p' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_client.c' line='164' column='1'/>
+        <return type-id='type-id-8'/>
+      </function-decl>
+      <function-decl name='pamc_converse' mangled-name='pamc_converse' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_converse.c' line='35' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_converse@@LIBPAMC_1.0' hash='fbfcfc8dd97de7f6'>
+        <parameter type-id='type-id-44' name='pch' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_converse.c' line='35' column='1'/>
+        <parameter type-id='type-id-55' name='prompt_p' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_converse.c' line='35' column='1'/>
+        <return type-id='type-id-8'/>
+      </function-decl>
+      <function-decl name='pamc_disable' mangled-name='pamc_disable' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='196' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_disable@@LIBPAMC_1.0' hash='79de4cbaf2b8e032'>
+        <parameter type-id='type-id-44' name='pch' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='196' column='1'/>
+        <parameter type-id='type-id-48' name='agent_id' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='196' column='1'/>
+        <return type-id='type-id-8'/>
+      </function-decl>
+      <function-decl name='pamc_load' mangled-name='pamc_load' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='244' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_load@@LIBPAMC_1.0' hash='79de4cbaf2b8e032'>
+        <parameter type-id='type-id-44' name='pch' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='196' column='1'/>
+        <parameter type-id='type-id-48' name='agent_id' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='196' column='1'/>
+        <return type-id='type-id-8'/>
+      </function-decl>
+      <function-decl name='pamc_list_agents' mangled-name='pamc_list_agents' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='429' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pamc_list_agents@@LIBPAMC_1.0' hash='6c31dc1210ca13f1'>
+        <parameter type-id='type-id-44' name='pch' filepath='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc/pamc_load.c' line='429' column='1'/>
+        <return type-id='type-id-22'/>
+      </function-decl>
+      <type-decl name='variadic parameter type' id='type-id-63'/>
+      <type-decl name='void' id='type-id-61'/>
+      <pointer-type-def type-id='type-id-61' id='type-id-64'/>
+    </abi-instr>
+    <abi-instr address-size='64' path='pamc_client.c' comp-dir-path='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc' language='LANG_C11'>
+      <function-decl name='getenv' filepath='/usr/include/stdlib.h' line='639' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='getenv' hash='bac6a89264ba699c'>
+        <parameter type-id='type-id-48'/>
+        <return type-id='type-id-16'/>
+      </function-decl>
+    </abi-instr>
+    <abi-instr address-size='64' path='pamc_converse.c' comp-dir-path='/usr/src/debug/pam-1.5.1-9.el9.x86_64/libpamc' language='LANG_C11'>
+      <function-decl name='write' filepath='/usr/include/unistd.h' line='378' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='write' hash='e1f135b405ab837f'>
+        <parameter type-id='type-id-8'/>
+        <parameter type-id='type-id-64'/>
+        <parameter type-id='type-id-45'/>
+        <return type-id='type-id-46'/>
+      </function-decl>
+    </abi-instr>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpam.so.0' architecture='elf-amd-x86_64' soname='libpam.so.0'>
+    <elf-needed>
+      <dependency name='libaudit.so.1'/>
+      <dependency name='libeconf.so.0'/>
+      <dependency name='libm.so.6'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pam_acct_mgmt' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_authenticate' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_chauthtok' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_close_session' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_end' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_fail_delay' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_authtok' version='LIBPAM_EXTENSION_1.1' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_authtok_noverify' version='LIBPAM_EXTENSION_1.1.1' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_authtok_verify' version='LIBPAM_EXTENSION_1.1.1' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_data' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_item' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_get_user' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_getenv' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_getenvlist' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_audit_write' version='LIBPAM_MODUTIL_1.1' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_check_user_in_passwd' version='LIBPAM_MODUTIL_1.4.1' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_drop_priv' version='LIBPAM_MODUTIL_1.1.3' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getgrgid' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getgrnam' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getlogin' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getpwnam' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getpwuid' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_getspnam' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_read' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_regain_priv' version='LIBPAM_MODUTIL_1.1.3' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_sanitize_helper_fds' version='LIBPAM_MODUTIL_1.1.9' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_search_key' version='LIBPAM_MODUTIL_1.3.2' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_user_in_group_nam_gid' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_user_in_group_nam_nam' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_user_in_group_uid_gid' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_user_in_group_uid_nam' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_modutil_write' version='LIBPAM_MODUTIL_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_open_session' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_prompt' version='LIBPAM_EXTENSION_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_putenv' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_set_data' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_set_item' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_setcred' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_start' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_start_confdir' version='LIBPAM_1.4' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_strerror' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_syslog' version='LIBPAM_EXTENSION_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_vprompt' version='LIBPAM_EXTENSION_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_vsyslog' version='LIBPAM_EXTENSION_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__asprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__ctype_b_loc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__ctype_tolower_loc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__errno_location' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__getdelim' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__sprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__syslog_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__vasprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='audit_close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='audit_log_acct_message' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='audit_open' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='calloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dcgettext' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dlclose' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dlerror' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dlopen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dlsym' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dup2' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='econf_freeFile' version='LIBECONF_0.2' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='econf_getStringValue' version='LIBECONF_0.2' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='econf_readDirs' version='LIBECONF_0.2' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='endutent' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fclose' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='feof' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fgets' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fopen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='geteuid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getgrgid_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getgrnam_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getgrouplist' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getgroups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getpwnam_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getpwuid_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getrlimit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getspnam_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getutline' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='initgroups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memmove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='open' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pipe' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='read' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='realloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='select' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setfsgid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setfsuid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setgroups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setutent' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stat' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stpcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcasecmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strlen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strrchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strsep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strspn' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strstr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='time' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='ttyname' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='write' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpam_misc.so.0' architecture='elf-amd-x86_64' soname='libpam_misc.so.0'>
+    <elf-needed>
+      <dependency name='libpam.so.0'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='misc_conv' version='LIBPAM_MISC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_drop_env' version='LIBPAM_MISC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_paste_env' version='LIBPAM_MISC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_setenv' version='LIBPAM_MISC_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <elf-variable-symbols>
+      <elf-symbol name='pam_binary_handler_fn' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_binary_handler_free' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_conv_die_line' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_conv_die_time' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_conv_died' size='4' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_conv_warn_line' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pam_misc_conv_warn_time' size='8' version='LIBPAM_MISC_1.0' is-default-version='yes' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-variable-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__asprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__fprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__printf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='alarm' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='calloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dcgettext' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='exit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fputc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fputs' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='isatty' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pam_getenv' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pam_putenv' version='LIBPAM_1.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='read' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sigaction' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sigaddset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sigemptyset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sigprocmask' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='tcgetattr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='tcsetattr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='time' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stderr' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdout' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+</abi-corpus-group>

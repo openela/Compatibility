@@ -1,0 +1,182 @@
+<abi-corpus-group version='2.4' architecture='elf-amd-x86_64'>
+  <abi-corpus version='2.4' path='libstdbuf.so' architecture='elf-amd-x86_64'>
+    <elf-needed>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__fprintf_chk' version='GLIBC_2.3.4' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dcgettext' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fileno' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getenv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setvbuf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strtoumax' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stderr' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdin' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdout' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+    <abi-instr address-size='64' path='&lt;artificial&gt;-c' comp-dir-path='/usr/src/debug/coreutils-8.32-31.el9.x86_64/separate' language='LANG_C11'>
+      <type-decl name='char' size-in-bits='8' hash='65b2d157027b431a' id='type-id-1'/>
+      <array-type-def dimensions='1' type-id='type-id-1' size-in-bits='8' hash='f7aed1c6cc6e7b3c' id='type-id-2'>
+        <subrange length='1' lower-bound='0' upper-bound='0' type-id='type-id-3' size-in-bits='64' is-anonymous='yes' hash='eba0a2b392137dcb' id='type-id-4'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-1' size-in-bits='160' hash='99641d293d1da856' id='type-id-5'>
+        <subrange length='20' lower-bound='0' upper-bound='19' type-id='type-id-3' size-in-bits='64' is-anonymous='yes' hash='1ca9e41140ea49be' id='type-id-6'/>
+      </array-type-def>
+      <type-decl name='int' size-in-bits='32' hash='09d17c08f594edc7' id='type-id-7'/>
+      <type-decl name='long int' size-in-bits='64' hash='b119fe0931d2ee10#2' id='type-id-8'/>
+      <type-decl name='signed char' size-in-bits='8' hash='3c595c3350588f18' id='type-id-9'/>
+      <class-decl name='_IO_FILE' is-struct='yes' visibility='default' size-in-bits='1728' filepath='/usr/include/bits/types/struct_FILE.h' line='49' column='1' hash='54bf40f701b4847a' id='type-id-10'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='_flags' type-id='type-id-7' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='51' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='_IO_read_ptr' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='54' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='_IO_read_end' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='55' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='_IO_read_base' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='56' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='_IO_write_base' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='57' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='_IO_write_ptr' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='58' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='_IO_write_end' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='59' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='_IO_buf_base' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='60' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='512'>
+          <var-decl name='_IO_buf_end' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='61' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='_IO_save_base' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='64' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='640'>
+          <var-decl name='_IO_backup_base' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='65' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='_IO_save_end' type-id='type-id-11' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='66' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='768'>
+          <var-decl name='_markers' type-id='type-id-12' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='68' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='832'>
+          <var-decl name='_chain' type-id='type-id-13' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='70' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='896'>
+          <var-decl name='_fileno' type-id='type-id-7' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='72' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='928'>
+          <var-decl name='_flags2' type-id='type-id-7' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='73' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='960'>
+          <var-decl name='_old_offset' type-id='type-id-14' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='74' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1024'>
+          <var-decl name='_cur_column' type-id='type-id-15' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='77' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1040'>
+          <var-decl name='_vtable_offset' type-id='type-id-9' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='78' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1048'>
+          <var-decl name='_shortbuf' type-id='type-id-2' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='79' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1088'>
+          <var-decl name='_lock' type-id='type-id-16' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='81' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1152'>
+          <var-decl name='_offset' type-id='type-id-17' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='89' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1216'>
+          <var-decl name='_codecvt' type-id='type-id-18' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='91' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1280'>
+          <var-decl name='_wide_data' type-id='type-id-19' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='92' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1344'>
+          <var-decl name='_freeres_list' type-id='type-id-13' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='93' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1408'>
+          <var-decl name='_freeres_buf' type-id='type-id-20' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='94' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1472'>
+          <var-decl name='__pad5' type-id='type-id-21' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='95' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1536'>
+          <var-decl name='_mode' type-id='type-id-7' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='96' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1568'>
+          <var-decl name='_unused2' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='98' column='1'/>
+        </data-member>
+      </class-decl>
+      <typedef-decl name='FILE' type-id='type-id-10' size-in-bits='1728' filepath='/usr/include/bits/types/FILE.h' line='7' column='1' id='type-id-22'/>
+      <typedef-decl name='_IO_lock_t' type-id='type-id-23' filepath='/usr/include/bits/types/struct_FILE.h' line='43' column='1' id='type-id-24'/>
+      <typedef-decl name='__off64_t' type-id='type-id-8' size-in-bits='64' filepath='/usr/include/bits/types.h' line='153' column='1' hash='b119fe0931d2ee10' id='type-id-17'/>
+      <typedef-decl name='__off_t' type-id='type-id-8' size-in-bits='64' filepath='/usr/include/bits/types.h' line='152' column='1' hash='b119fe0931d2ee10' id='type-id-14'/>
+      <typedef-decl name='__uintmax_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/include/bits/types.h' line='73' column='1' hash='8fdc5eea2983a729' id='type-id-25'/>
+      <typedef-decl name='size_t' type-id='type-id-3' size-in-bits='64' filepath='/usr/lib/gcc/x86_64-redhat-linux/11/include/stddef.h' line='209' column='1' hash='8fdc5eea2983a729' id='type-id-21'/>
+      <typedef-decl name='uintmax_t' type-id='type-id-25' size-in-bits='64' filepath='/usr/include/stdint.h' line='102' column='1' hash='8fdc5eea2983a729' id='type-id-26'/>
+      <type-decl name='unsigned long int' size-in-bits='64' hash='8fdc5eea2983a729' id='type-id-3'/>
+      <type-decl name='unsigned short int' size-in-bits='16' hash='d7723bb93a30b11d#2' id='type-id-15'/>
+      <pointer-type-def type-id='type-id-22' size-in-bits='64' hash='4cdc26b379a5c62d' id='type-id-27'/>
+      <qualified-type-def type-id='type-id-27' restrict='yes' hash='6a2cf982d0fba87f' id='type-id-28'/>
+      <pointer-type-def type-id='type-id-10' size-in-bits='64' hash='071f36dcbe00ad00' id='type-id-13'/>
+      <pointer-type-def type-id='type-id-1' size-in-bits='64' hash='e533f42d1dd4942c' id='type-id-11'/>
+      <qualified-type-def type-id='type-id-11' restrict='yes' hash='566dfacc48804f50' id='type-id-29'/>
+      <pointer-type-def type-id='type-id-11' size-in-bits='64' hash='a93039fe023ed77b' id='type-id-30'/>
+      <qualified-type-def type-id='type-id-30' restrict='yes' hash='b04f089b5ae14a6d' id='type-id-31'/>
+      <qualified-type-def type-id='type-id-1' const='yes' hash='3e50fd33f9bb78d9' id='type-id-32'/>
+      <pointer-type-def type-id='type-id-32' size-in-bits='64' hash='c44743f354f6a443' id='type-id-33'/>
+      <qualified-type-def type-id='type-id-33' restrict='yes' hash='b7d5472019e79b5f' id='type-id-34'/>
+      <pointer-type-def type-id='type-id-35' size-in-bits='64' id='type-id-18'/>
+      <pointer-type-def type-id='type-id-24' size-in-bits='64' id='type-id-16'/>
+      <pointer-type-def type-id='type-id-36' size-in-bits='64' id='type-id-12'/>
+      <pointer-type-def type-id='type-id-37' size-in-bits='64' id='type-id-19'/>
+      <class-decl name='_IO_codecvt' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-35'/>
+      <class-decl name='_IO_marker' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-36'/>
+      <class-decl name='_IO_wide_data' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-37'/>
+      <type-decl name='variadic parameter type' id='type-id-38'/>
+      <type-decl name='void' id='type-id-23'/>
+      <pointer-type-def type-id='type-id-23' id='type-id-20'/>
+    </abi-instr>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libstdbuf.so' architecture='elf-amd-x86_64'>
+    <elf-needed>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__fprintf_chk' version='GLIBC_2.3.4' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dcgettext' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fileno' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getenv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setvbuf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strtoumax' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stderr' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdin' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdout' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+</abi-corpus-group>

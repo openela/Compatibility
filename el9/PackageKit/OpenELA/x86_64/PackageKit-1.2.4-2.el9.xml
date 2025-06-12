@@ -1,0 +1,948 @@
+<abi-corpus-group version='2.4' architecture='elf-amd-x86_64'>
+  <abi-corpus version='2.4' path='libpk_backend_test_thread.so' architecture='elf-amd-x86_64' soname='libpk_backend_test_thread.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+      <dependency name='libgcc_s.so.1'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='_Unwind_Resume' version='GCC_3.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gcc_personality_v0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_log' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_usleep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_variant_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_filter_bitfield_to_string' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_error_code' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_package' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_percentage' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_status' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_thread_create' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+    <abi-instr address-size='64' path='../backends/test/pk-backend-test-thread.c' comp-dir-path='/usr/src/debug/PackageKit-1.2.4-2.el9.x86_64/x86_64-redhat-linux-gnu' language='LANG_C99'>
+      <function-decl name='pk_filter_bitfield_to_string' filepath='../lib/packagekit-glib2/pk-bitfield.h' line='105' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_filter_bitfield_to_string' hash='f95bd084992ff5fb'>
+        <parameter type-id='type-id-1'/>
+        <return type-id='type-id-2'/>
+      </function-decl>
+      <function-decl name='g_usleep' filepath='/usr/include/glib-2.0/glib/gtimer.h' line='63' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='g_usleep' hash='e0055d99adb0e173'>
+        <parameter type-id='type-id-3'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+    </abi-instr>
+    <abi-instr address-size='64' path='&lt;artificial&gt;-c' comp-dir-path='/usr/src/debug/PackageKit-1.2.4-2.el9.x86_64/x86_64-redhat-linux-gnu' language='LANG_C99'>
+      <type-decl name='char' size-in-bits='8' hash='65b2d157027b431a' id='type-id-5'/>
+      <enum-decl name='GLogLevelFlags' naming-typedef-id='type-id-6' size-in-bits='32' alignment-in-bits='32' filepath='/usr/include/glib-2.0/glib/gmessages.h' line='54' column='1' hash='cb44dc2badf4acc0' id='type-id-7'>
+        <underlying-type type-id='type-id-8'/>
+        <enumerator name='G_LOG_FLAG_RECURSION' value='1'/>
+        <enumerator name='G_LOG_FLAG_FATAL' value='2'/>
+        <enumerator name='G_LOG_LEVEL_ERROR' value='4'/>
+        <enumerator name='G_LOG_LEVEL_CRITICAL' value='8'/>
+        <enumerator name='G_LOG_LEVEL_WARNING' value='16'/>
+        <enumerator name='G_LOG_LEVEL_MESSAGE' value='32'/>
+        <enumerator name='G_LOG_LEVEL_INFO' value='64'/>
+        <enumerator name='G_LOG_LEVEL_DEBUG' value='128'/>
+        <enumerator name='G_LOG_LEVEL_MASK' value='-4'/>
+      </enum-decl>
+      <enum-decl name='PkErrorEnum' naming-typedef-id='type-id-9' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='446' column='1' hash='41837f796e3169dd' id='type-id-10'>
+        <underlying-type type-id='type-id-8'/>
+        <enumerator name='PK_ERROR_ENUM_UNKNOWN' value='0'/>
+        <enumerator name='PK_ERROR_ENUM_OOM' value='1'/>
+        <enumerator name='PK_ERROR_ENUM_NO_NETWORK' value='2'/>
+        <enumerator name='PK_ERROR_ENUM_NOT_SUPPORTED' value='3'/>
+        <enumerator name='PK_ERROR_ENUM_INTERNAL_ERROR' value='4'/>
+        <enumerator name='PK_ERROR_ENUM_GPG_FAILURE' value='5'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_ID_INVALID' value='6'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_NOT_INSTALLED' value='7'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_NOT_FOUND' value='8'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_ALREADY_INSTALLED' value='9'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_DOWNLOAD_FAILED' value='10'/>
+        <enumerator name='PK_ERROR_ENUM_GROUP_NOT_FOUND' value='11'/>
+        <enumerator name='PK_ERROR_ENUM_GROUP_LIST_INVALID' value='12'/>
+        <enumerator name='PK_ERROR_ENUM_DEP_RESOLUTION_FAILED' value='13'/>
+        <enumerator name='PK_ERROR_ENUM_FILTER_INVALID' value='14'/>
+        <enumerator name='PK_ERROR_ENUM_CREATE_THREAD_FAILED' value='15'/>
+        <enumerator name='PK_ERROR_ENUM_TRANSACTION_ERROR' value='16'/>
+        <enumerator name='PK_ERROR_ENUM_TRANSACTION_CANCELLED' value='17'/>
+        <enumerator name='PK_ERROR_ENUM_NO_CACHE' value='18'/>
+        <enumerator name='PK_ERROR_ENUM_REPO_NOT_FOUND' value='19'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_REMOVE_SYSTEM_PACKAGE' value='20'/>
+        <enumerator name='PK_ERROR_ENUM_PROCESS_KILL' value='21'/>
+        <enumerator name='PK_ERROR_ENUM_FAILED_INITIALIZATION' value='22'/>
+        <enumerator name='PK_ERROR_ENUM_FAILED_FINALISE' value='23'/>
+        <enumerator name='PK_ERROR_ENUM_FAILED_CONFIG_PARSING' value='24'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_CANCEL' value='25'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_GET_LOCK' value='26'/>
+        <enumerator name='PK_ERROR_ENUM_NO_PACKAGES_TO_UPDATE' value='27'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_WRITE_REPO_CONFIG' value='28'/>
+        <enumerator name='PK_ERROR_ENUM_LOCAL_INSTALL_FAILED' value='29'/>
+        <enumerator name='PK_ERROR_ENUM_BAD_GPG_SIGNATURE' value='30'/>
+        <enumerator name='PK_ERROR_ENUM_MISSING_GPG_SIGNATURE' value='31'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_INSTALL_SOURCE_PACKAGE' value='32'/>
+        <enumerator name='PK_ERROR_ENUM_REPO_CONFIGURATION_ERROR' value='33'/>
+        <enumerator name='PK_ERROR_ENUM_NO_LICENSE_AGREEMENT' value='34'/>
+        <enumerator name='PK_ERROR_ENUM_FILE_CONFLICTS' value='35'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_CONFLICTS' value='36'/>
+        <enumerator name='PK_ERROR_ENUM_REPO_NOT_AVAILABLE' value='37'/>
+        <enumerator name='PK_ERROR_ENUM_INVALID_PACKAGE_FILE' value='38'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_INSTALL_BLOCKED' value='39'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_CORRUPT' value='40'/>
+        <enumerator name='PK_ERROR_ENUM_ALL_PACKAGES_ALREADY_INSTALLED' value='41'/>
+        <enumerator name='PK_ERROR_ENUM_FILE_NOT_FOUND' value='42'/>
+        <enumerator name='PK_ERROR_ENUM_NO_MORE_MIRRORS_TO_TRY' value='43'/>
+        <enumerator name='PK_ERROR_ENUM_NO_DISTRO_UPGRADE_DATA' value='44'/>
+        <enumerator name='PK_ERROR_ENUM_INCOMPATIBLE_ARCHITECTURE' value='45'/>
+        <enumerator name='PK_ERROR_ENUM_NO_SPACE_ON_DEVICE' value='46'/>
+        <enumerator name='PK_ERROR_ENUM_MEDIA_CHANGE_REQUIRED' value='47'/>
+        <enumerator name='PK_ERROR_ENUM_NOT_AUTHORIZED' value='48'/>
+        <enumerator name='PK_ERROR_ENUM_UPDATE_NOT_FOUND' value='49'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_INSTALL_REPO_UNSIGNED' value='50'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_UPDATE_REPO_UNSIGNED' value='51'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_GET_FILELIST' value='52'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_GET_REQUIRES' value='53'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_DISABLE_REPOSITORY' value='54'/>
+        <enumerator name='PK_ERROR_ENUM_RESTRICTED_DOWNLOAD' value='55'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_FAILED_TO_CONFIGURE' value='56'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_FAILED_TO_BUILD' value='57'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_FAILED_TO_INSTALL' value='58'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_FAILED_TO_REMOVE' value='59'/>
+        <enumerator name='PK_ERROR_ENUM_UPDATE_FAILED_DUE_TO_RUNNING_PROCESS' value='60'/>
+        <enumerator name='PK_ERROR_ENUM_PACKAGE_DATABASE_CHANGED' value='61'/>
+        <enumerator name='PK_ERROR_ENUM_PROVIDE_TYPE_NOT_SUPPORTED' value='62'/>
+        <enumerator name='PK_ERROR_ENUM_INSTALL_ROOT_INVALID' value='63'/>
+        <enumerator name='PK_ERROR_ENUM_CANNOT_FETCH_SOURCES' value='64'/>
+        <enumerator name='PK_ERROR_ENUM_CANCELLED_PRIORITY' value='65'/>
+        <enumerator name='PK_ERROR_ENUM_UNFINISHED_TRANSACTION' value='66'/>
+        <enumerator name='PK_ERROR_ENUM_LOCK_REQUIRED' value='67'/>
+        <enumerator name='PK_ERROR_ENUM_REPO_ALREADY_SET' value='68'/>
+        <enumerator name='PK_ERROR_ENUM_LAST' value='69'/>
+      </enum-decl>
+      <enum-decl name='PkInfoEnum' naming-typedef-id='type-id-11' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='651' column='1' hash='6762430330691653' id='type-id-12'>
+        <underlying-type type-id='type-id-8'/>
+        <enumerator name='PK_INFO_ENUM_UNKNOWN' value='0'/>
+        <enumerator name='PK_INFO_ENUM_INSTALLED' value='1'/>
+        <enumerator name='PK_INFO_ENUM_AVAILABLE' value='2'/>
+        <enumerator name='PK_INFO_ENUM_LOW' value='3'/>
+        <enumerator name='PK_INFO_ENUM_ENHANCEMENT' value='4'/>
+        <enumerator name='PK_INFO_ENUM_NORMAL' value='5'/>
+        <enumerator name='PK_INFO_ENUM_BUGFIX' value='6'/>
+        <enumerator name='PK_INFO_ENUM_IMPORTANT' value='7'/>
+        <enumerator name='PK_INFO_ENUM_SECURITY' value='8'/>
+        <enumerator name='PK_INFO_ENUM_BLOCKED' value='9'/>
+        <enumerator name='PK_INFO_ENUM_DOWNLOADING' value='10'/>
+        <enumerator name='PK_INFO_ENUM_UPDATING' value='11'/>
+        <enumerator name='PK_INFO_ENUM_INSTALLING' value='12'/>
+        <enumerator name='PK_INFO_ENUM_REMOVING' value='13'/>
+        <enumerator name='PK_INFO_ENUM_CLEANUP' value='14'/>
+        <enumerator name='PK_INFO_ENUM_OBSOLETING' value='15'/>
+        <enumerator name='PK_INFO_ENUM_COLLECTION_INSTALLED' value='16'/>
+        <enumerator name='PK_INFO_ENUM_COLLECTION_AVAILABLE' value='17'/>
+        <enumerator name='PK_INFO_ENUM_FINISHED' value='18'/>
+        <enumerator name='PK_INFO_ENUM_REINSTALLING' value='19'/>
+        <enumerator name='PK_INFO_ENUM_DOWNGRADING' value='20'/>
+        <enumerator name='PK_INFO_ENUM_PREPARING' value='21'/>
+        <enumerator name='PK_INFO_ENUM_DECOMPRESSING' value='22'/>
+        <enumerator name='PK_INFO_ENUM_UNTRUSTED' value='23'/>
+        <enumerator name='PK_INFO_ENUM_TRUSTED' value='24'/>
+        <enumerator name='PK_INFO_ENUM_UNAVAILABLE' value='25'/>
+        <enumerator name='PK_INFO_ENUM_CRITICAL' value='26'/>
+        <enumerator name='PK_INFO_ENUM_LAST' value='27'/>
+      </enum-decl>
+      <enum-decl name='PkStatusEnum' naming-typedef-id='type-id-13' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='184' column='1' hash='e46d39e8a10e46ae' id='type-id-14'>
+        <underlying-type type-id='type-id-8'/>
+        <enumerator name='PK_STATUS_ENUM_UNKNOWN' value='0'/>
+        <enumerator name='PK_STATUS_ENUM_WAIT' value='1'/>
+        <enumerator name='PK_STATUS_ENUM_SETUP' value='2'/>
+        <enumerator name='PK_STATUS_ENUM_RUNNING' value='3'/>
+        <enumerator name='PK_STATUS_ENUM_QUERY' value='4'/>
+        <enumerator name='PK_STATUS_ENUM_INFO' value='5'/>
+        <enumerator name='PK_STATUS_ENUM_REMOVE' value='6'/>
+        <enumerator name='PK_STATUS_ENUM_REFRESH_CACHE' value='7'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD' value='8'/>
+        <enumerator name='PK_STATUS_ENUM_INSTALL' value='9'/>
+        <enumerator name='PK_STATUS_ENUM_UPDATE' value='10'/>
+        <enumerator name='PK_STATUS_ENUM_CLEANUP' value='11'/>
+        <enumerator name='PK_STATUS_ENUM_OBSOLETE' value='12'/>
+        <enumerator name='PK_STATUS_ENUM_DEP_RESOLVE' value='13'/>
+        <enumerator name='PK_STATUS_ENUM_SIG_CHECK' value='14'/>
+        <enumerator name='PK_STATUS_ENUM_TEST_COMMIT' value='15'/>
+        <enumerator name='PK_STATUS_ENUM_COMMIT' value='16'/>
+        <enumerator name='PK_STATUS_ENUM_REQUEST' value='17'/>
+        <enumerator name='PK_STATUS_ENUM_FINISHED' value='18'/>
+        <enumerator name='PK_STATUS_ENUM_CANCEL' value='19'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_REPOSITORY' value='20'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_PACKAGELIST' value='21'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_FILELIST' value='22'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_CHANGELOG' value='23'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_GROUP' value='24'/>
+        <enumerator name='PK_STATUS_ENUM_DOWNLOAD_UPDATEINFO' value='25'/>
+        <enumerator name='PK_STATUS_ENUM_REPACKAGING' value='26'/>
+        <enumerator name='PK_STATUS_ENUM_LOADING_CACHE' value='27'/>
+        <enumerator name='PK_STATUS_ENUM_SCAN_APPLICATIONS' value='28'/>
+        <enumerator name='PK_STATUS_ENUM_GENERATE_PACKAGE_LIST' value='29'/>
+        <enumerator name='PK_STATUS_ENUM_WAITING_FOR_LOCK' value='30'/>
+        <enumerator name='PK_STATUS_ENUM_WAITING_FOR_AUTH' value='31'/>
+        <enumerator name='PK_STATUS_ENUM_SCAN_PROCESS_LIST' value='32'/>
+        <enumerator name='PK_STATUS_ENUM_CHECK_EXECUTABLE_FILES' value='33'/>
+        <enumerator name='PK_STATUS_ENUM_CHECK_LIBRARIES' value='34'/>
+        <enumerator name='PK_STATUS_ENUM_COPY_FILES' value='35'/>
+        <enumerator name='PK_STATUS_ENUM_RUN_HOOK' value='36'/>
+        <enumerator name='PK_STATUS_ENUM_LAST' value='37'/>
+      </enum-decl>
+      <type-decl name='int' size-in-bits='32' hash='09d17c08f594edc7' id='type-id-15'/>
+      <class-decl name='PkBackend' is-struct='yes' naming-typedef-id='type-id-16' visibility='default' size-in-bits='256' filepath='../src/pk-backend.h' line='51' column='1' hash='7868acb2865881c4' id='type-id-17'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='parent' type-id='type-id-18' visibility='default' filepath='../src/pk-backend.h' line='53' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='priv' type-id='type-id-19' visibility='default' filepath='../src/pk-backend.h' line='54' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='PkBackendJob' is-struct='yes' naming-typedef-id='type-id-20' visibility='default' size-in-bits='256' filepath='../src/pk-backend-job.h' line='66' column='1' hash='fcdc9bda5dc7930a' id='type-id-21'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='parent' type-id='type-id-18' visibility='default' filepath='../src/pk-backend-job.h' line='68' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='priv' type-id='type-id-22' visibility='default' filepath='../src/pk-backend-job.h' line='69' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='_GObject' is-struct='yes' visibility='default' size-in-bits='192' filepath='/usr/include/glib-2.0/gobject/gobject.h' line='250' column='1' hash='db1fbbe14f2aacaf' id='type-id-23'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='g_type_instance' type-id='type-id-24' visibility='default' filepath='/usr/include/glib-2.0/gobject/gobject.h' line='252' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='ref_count' type-id='type-id-25' visibility='default' filepath='/usr/include/glib-2.0/gobject/gobject.h' line='255' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='qdata' type-id='type-id-26' visibility='default' filepath='/usr/include/glib-2.0/gobject/gobject.h' line='256' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='_GTypeClass' is-struct='yes' visibility='default' size-in-bits='64' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='408' column='1' hash='5069632588d09e4e' id='type-id-27'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='g_type' type-id='type-id-28' visibility='default' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='411' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='_GTypeInstance' is-struct='yes' visibility='default' size-in-bits='64' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='418' column='1' hash='702e9d196e69b503' id='type-id-29'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='g_class' type-id='type-id-30' visibility='default' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='421' column='1'/>
+        </data-member>
+      </class-decl>
+      <typedef-decl name='GDestroyNotify' type-id='type-id-31' size-in-bits='64' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='113' column='1' hash='fd7a63c0c6c822c4' id='type-id-32'/>
+      <typedef-decl name='GLogLevelFlags' type-id='type-id-7' size-in-bits='32' alignment-in-bits='32' filepath='/usr/include/glib-2.0/glib/gmessages.h' line='68' column='1' hash='cb44dc2badf4acc0' id='type-id-6'/>
+      <typedef-decl name='GObject' type-id='type-id-23' size-in-bits='192' filepath='/usr/include/glib-2.0/gobject/gobject.h' line='192' column='1' id='type-id-18'/>
+      <typedef-decl name='GType' type-id='type-id-33' size-in-bits='64' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='384' column='1' hash='8fdc5eea2983a729' id='type-id-28'/>
+      <typedef-decl name='GTypeClass' type-id='type-id-27' size-in-bits='64' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='391' column='1' id='type-id-34'/>
+      <typedef-decl name='GTypeInstance' type-id='type-id-29' size-in-bits='64' filepath='/usr/include/glib-2.0/gobject/gtype.h' line='393' column='1' id='type-id-24'/>
+      <typedef-decl name='PkBackend' type-id='type-id-17' size-in-bits='256' filepath='../src/pk-backend.h' line='55' column='1' id='type-id-16'/>
+      <typedef-decl name='PkBackendJob' type-id='type-id-21' size-in-bits='256' filepath='../src/pk-backend-job.h' line='70' column='1' id='type-id-20'/>
+      <typedef-decl name='PkBackendJobThreadFunc' type-id='type-id-35' size-in-bits='64' filepath='../src/pk-backend-job.h' line='162' column='1' hash='fd7a63c0c6c822c4' id='type-id-36'/>
+      <typedef-decl name='PkBitfield' type-id='type-id-37' size-in-bits='64' filepath='../lib/packagekit-glib2/pk-bitfield.h' line='38' column='1' hash='8fdc5eea2983a729' id='type-id-1'/>
+      <typedef-decl name='PkErrorEnum' type-id='type-id-10' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='517' column='1' hash='41837f796e3169dd' id='type-id-9'/>
+      <typedef-decl name='PkInfoEnum' type-id='type-id-12' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='680' column='1' hash='6762430330691653' id='type-id-11'/>
+      <typedef-decl name='PkStatusEnum' type-id='type-id-14' size-in-bits='32' alignment-in-bits='32' filepath='../lib/packagekit-glib2/pk-enum.h' line='223' column='1' hash='e46d39e8a10e46ae' id='type-id-13'/>
+      <typedef-decl name='gboolean' type-id='type-id-38' size-in-bits='32' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='50' column='1' hash='09d17c08f594edc7' id='type-id-39'/>
+      <typedef-decl name='gchar' type-id='type-id-5' size-in-bits='8' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='46' column='1' hash='65b2d157027b431a' id='type-id-40'/>
+      <typedef-decl name='gint' type-id='type-id-15' size-in-bits='32' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='49' column='1' hash='09d17c08f594edc7' id='type-id-38'/>
+      <typedef-decl name='gsize' type-id='type-id-41' size-in-bits='64' filepath='/usr/lib64/glib-2.0/include/glibconfig.h' line='78' column='1' hash='8fdc5eea2983a729' id='type-id-33'/>
+      <typedef-decl name='guint' type-id='type-id-42' size-in-bits='32' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='55' column='1' hash='e66b43f97c38e87a' id='type-id-25'/>
+      <typedef-decl name='guint64' type-id='type-id-41' size-in-bits='64' filepath='/usr/lib64/glib-2.0/include/glibconfig.h' line='62' column='1' hash='8fdc5eea2983a729' id='type-id-37'/>
+      <typedef-decl name='gulong' type-id='type-id-41' size-in-bits='64' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='54' column='1' hash='8fdc5eea2983a729' id='type-id-3'/>
+      <type-decl name='unnamed-enum-underlying-type-32' size-in-bits='32' alignment-in-bits='32' is-anonymous='yes' hash='5181a58e665b3619' id='type-id-8'/>
+      <type-decl name='unsigned int' size-in-bits='32' hash='e66b43f97c38e87a' id='type-id-42'/>
+      <type-decl name='unsigned long int' size-in-bits='64' hash='8fdc5eea2983a729#2' id='type-id-41'/>
+      <pointer-type-def type-id='type-id-34' size-in-bits='64' hash='95b352ae0855cfe2' id='type-id-30'/>
+      <pointer-type-def type-id='type-id-16' size-in-bits='64' hash='25b5731c06452307' id='type-id-43'/>
+      <pointer-type-def type-id='type-id-20' size-in-bits='64' hash='b3010f5f8ee673dd' id='type-id-44'/>
+      <qualified-type-def type-id='type-id-40' const='yes' hash='b9f89cb05ba8439c' id='type-id-45'/>
+      <pointer-type-def type-id='type-id-45' size-in-bits='64' hash='517acb362f3f5873' id='type-id-46'/>
+      <pointer-type-def type-id='type-id-40' size-in-bits='64' hash='cbdb20c7890e205d' id='type-id-2'/>
+      <pointer-type-def type-id='type-id-2' size-in-bits='64' hash='b850e17205d9f8d1' id='type-id-47'/>
+      <pointer-type-def type-id='type-id-48' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-35'/>
+      <pointer-type-def type-id='type-id-49' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-31'/>
+      <pointer-type-def type-id='type-id-50' size-in-bits='64' id='type-id-26'/>
+      <pointer-type-def type-id='type-id-51' size-in-bits='64' id='type-id-52'/>
+      <pointer-type-def type-id='type-id-53' size-in-bits='64' id='type-id-54'/>
+      <pointer-type-def type-id='type-id-55' size-in-bits='64' id='type-id-56'/>
+      <pointer-type-def type-id='type-id-57' size-in-bits='64' id='type-id-22'/>
+      <pointer-type-def type-id='type-id-58' size-in-bits='64' id='type-id-19'/>
+      <class-decl name='PkBackendJobPrivate' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-59'/>
+      <class-decl name='PkBackendPrivate' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-60'/>
+      <class-decl name='_GData' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-61'/>
+      <class-decl name='_GKeyFile' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-62'/>
+      <class-decl name='_GTimer' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-63'/>
+      <class-decl name='_GVariant' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-64'/>
+      <function-decl name='pk_backend_get_description' mangled-name='pk_backend_get_description' filepath='../backends/test/pk-backend-test-thread.c' line='30' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_get_description' hash='754baf2eca3fe725'>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='30' column='1'/>
+        <return type-id='type-id-46'/>
+      </function-decl>
+      <function-decl name='pk_backend_initialize' mangled-name='pk_backend_initialize' filepath='../backends/test/pk-backend-test-thread.c' line='36' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_initialize' hash='a9b87487efbcb4c5'>
+        <parameter type-id='type-id-52' name='conf' filepath='../backends/test/pk-backend-test-thread.c' line='36' column='1'/>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='36' column='1'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+      <function-decl name='pk_backend_destroy' mangled-name='pk_backend_destroy' filepath='../backends/test/pk-backend-test-thread.c' line='42' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_destroy' hash='a9b87487efbcb4c5'>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='42' column='1'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+      <function-decl name='pk_backend_search_groups' mangled-name='pk_backend_search_groups' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_search_groups' hash='995dbd23d32ac8c4'>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-44' name='job' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-1' name='filters' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-47' name='values' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+      <function-decl name='pk_backend_search_names' mangled-name='pk_backend_search_names' filepath='../backends/test/pk-backend-test-thread.c' line='106' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_search_names' hash='995dbd23d32ac8c4'>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-44' name='job' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-1' name='filters' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <parameter type-id='type-id-47' name='values' filepath='../backends/test/pk-backend-test-thread.c' line='60' column='1'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+      <function-decl name='pk_backend_cancel' mangled-name='pk_backend_cancel' filepath='../backends/test/pk-backend-test-thread.c' line='114' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='pk_backend_cancel' hash='875d55a42a698958'>
+        <parameter type-id='type-id-43' name='backend' filepath='../backends/test/pk-backend-test-thread.c' line='114' column='1'/>
+        <parameter type-id='type-id-44' name='job' filepath='../backends/test/pk-backend-test-thread.c' line='114' column='1'/>
+        <return type-id='type-id-4'/>
+      </function-decl>
+      <typedef-decl name='PkBackendJobPrivate' type-id='type-id-59' filepath='../src/pk-backend-job.h' line='39' column='1' id='type-id-57'/>
+      <typedef-decl name='PkBackendPrivate' type-id='type-id-60' filepath='../src/pk-backend.h' line='49' column='1' id='type-id-58'/>
+      <typedef-decl name='GData' type-id='type-id-61' filepath='/usr/include/glib-2.0/glib/gdataset.h' line='36' column='1' id='type-id-50'/>
+      <typedef-decl name='GKeyFile' type-id='type-id-62' filepath='/usr/include/glib-2.0/glib/gkeyfile.h' line='48' column='1' id='type-id-51'/>
+      <typedef-decl name='GTimer' type-id='type-id-63' filepath='/usr/include/glib-2.0/glib/gtimer.h' line='40' column='1' id='type-id-53'/>
+      <typedef-decl name='gpointer' type-id='type-id-65' filepath='/usr/include/glib-2.0/glib/gtypes.h' line='103' column='1' id='type-id-66'/>
+      <typedef-decl name='GVariant' type-id='type-id-64' filepath='/usr/include/glib-2.0/glib/gvariant.h' line='34' column='1' id='type-id-55'/>
+      <type-decl name='variadic parameter type' id='type-id-67'/>
+      <type-decl name='void' id='type-id-4'/>
+      <pointer-type-def type-id='type-id-4' id='type-id-65'/>
+      <function-type size-in-bits='64' hash='bab1ac7df83ebbd7' id='type-id-48'>
+        <parameter type-id='type-id-44'/>
+        <parameter type-id='type-id-56'/>
+        <parameter type-id='type-id-66'/>
+        <return type-id='type-id-4'/>
+      </function-type>
+      <function-type size-in-bits='64' hash='7f32ffea222edbe7' id='type-id-49'>
+        <parameter type-id='type-id-66'/>
+        <return type-id='type-id-4'/>
+      </function-type>
+    </abi-instr>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_dnf.so' architecture='elf-amd-x86_64' soname='libpk_backend_dnf.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+      <dependency name='libgobject-2.0.so.0'/>
+      <dependency name='libgio-2.0.so.0'/>
+      <dependency name='libappstream-glib.so.8'/>
+      <dependency name='libdnf.so.2'/>
+      <dependency name='librpmio.so.9'/>
+      <dependency name='libgcc_s.so.1'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='dnf_advisory_kind_to_info_enum' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_emit_package' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_emit_package_array' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_emit_package_list' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_emit_package_list_filter' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_get_filter_for_ids' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_update_severity_to_enum' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='dnf_validate_supported_repo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_download_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_author' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_filters' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_mime_types' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_repo_list' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_update_detail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_updates' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_refresh_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_remove_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repair_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_enable' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_remove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_set_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_resolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_start_job' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_stop_job' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_supports_parallelization' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_update_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_upgrade_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_what_provides' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='_Unwind_Resume' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gcc_personality_v0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' version='GLIBC_2.4' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='as_utils_install_filename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisory_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisory_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisory_get_kind' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisory_get_references' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisory_get_severity' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisoryref_get_kind' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_advisoryref_get_url' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_cache_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_install_root' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_install_weak_deps' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_installonly_limit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_installonly_pkgs' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_keep_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_native_arches' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_release_ver' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_repo_loader' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_repos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_repos_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_solv_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_get_vars_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_cache_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_http_proxy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_install_root' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_keep_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_lock_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_release_ver' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_repos_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_rpm_verbosity' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_solv_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_vars_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_vendor_cache_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_set_vendor_solv_dir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_context_setup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_db_ensure_origin_pkg' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_db_ensure_origin_pkglist' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_error_quark' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_goal_depsolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_goal_get_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_array_get_download_size' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_evr_cmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_advisories' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_cost' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_downloadsize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_evr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_info' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_installsize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_license' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_location' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_name' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_nevra' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_origin' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_package_id' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_repo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_reponame' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_summary' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_get_url' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_installed' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_is_devel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_is_downloaded' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_is_gui' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_is_installonly' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_set_action' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_set_filename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_package_set_info' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_packageset_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_check' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_clean' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_commit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_download_package' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_enabled' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_filename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_filename_md' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_gpgcheck' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_id' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_get_kind' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_is_devel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_is_source' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_loader_get_repo_by_id' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_loader_get_repos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_loader_has_removable_repos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_set_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_repo_update' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_add_cmdline_package' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_add_repos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_evr_cmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_filter_modules' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_load_system_repo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_set_cachedir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_set_installonly' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_set_installonly_limit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_set_rootdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_sack_setup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_action_start' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_done_real' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_finished_real' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_get_child' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_get_speed' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_release_locks' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_set_cancellable' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_set_number_steps_real' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_set_steps_real' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_state_take_lock' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_commit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_depsolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_download' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_ensure_repo_list' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_get_db' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_get_remote_pkgs' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_set_dont_solve_goal' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_set_flags' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_set_repos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='dnf_transaction_set_uid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ascii_strcasecmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_assertion_message_expr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_build_filename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_clear_error' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_dir_close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_dir_open' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_dir_read_name' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_error_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_error_matches' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_file_delete' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_file_new_for_path' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_file_test' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_contains' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_get_values' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_insert' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_lookup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_new_full' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_remove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_replace' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_hash_table_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_key_file_get_boolean' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_key_file_get_string' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_key_file_ref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_key_file_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_list_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_log' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_malloc0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_malloc0_n' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_mutex_clear' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_mutex_init' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_mutex_lock' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_mutex_unlock' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_get_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_ref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_set_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_path_get_basename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_prefix_error' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_propagate_error' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ptr_array_add' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ptr_array_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ptr_array_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ptr_array_new_with_free_func' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_ptr_array_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_set_error' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_signal_connect_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_slice_alloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_slice_free1' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_spawn_sync' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_str_equal' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_str_has_prefix' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_str_hash' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strcmp0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdup_printf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdupv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strfreev' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_string_append' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_string_append_printf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_string_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_string_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_string_truncate' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strjoinv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strv_length' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_elapsed' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timer_reset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_type_check_instance_cast' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_unlink' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_variant_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_create' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_distupgrade_all' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_erase' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_install' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_downgrades' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_erasures' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_installs' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_obsoleted' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_reinstalls' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_list_upgrades' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_upgrade_all' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_goal_upgrade_to' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_clear' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_create' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_filter' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_filter_in' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_filter_latest_per_arch' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_filter_package_in' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_filter_provides_in' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_run' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='hy_query_run_set' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_bitfield_from_enums' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_debug_add_log_domain' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_get_distro_version_id' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_package_id_check' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_package_id_split' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_package_id_to_printable' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_status_enum_to_string' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='realpath' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='remove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='rpmvercmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_convert_uri' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_get_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_installed_db_changed' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_details_full' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_error_code' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_files' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_finished' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_backend' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_cache_age' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_cancellable' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_proxy_http' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_role' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_transaction_flags' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_uid' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_package' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_package_full' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_repo_detail' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_allow_cancel' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_download_size_remaining' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_percentage' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_speed' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_status' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_thread_create' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_update_detail' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_repo_list_changed' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_set_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_transaction_inhibit_end' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_transaction_inhibit_start' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_directory_find_files_with_suffix' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_directory_remove_contents' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_dummy.so' architecture='elf-amd-x86_64' soname='libpk_backend_dummy.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+      <dependency name='libgobject-2.0.so.0'/>
+      <dependency name='libgio-2.0.so.0'/>
+      <dependency name='libgcc_s.so.1'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_depends_on' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_download_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_author' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_distro_upgrades' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_filters' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_mime_types' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_repo_list' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_update_detail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_updates' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_signature' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_refresh_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_remove_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repair_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_enable' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_set_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_required_by' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_resolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_start_job' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_stop_job' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_supports_parallelization' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_update_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_upgrade_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_what_provides' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='_Unwind_Resume' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gcc_personality_v0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' version='GLIBC_2.4' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_build_filename' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_cancellable_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_cancellable_is_cancelled' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_cancellable_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_error_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_file_set_contents' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_log' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_malloc0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_connect' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_create_source' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_receive' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_send' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_set_blocking' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_socket_set_keepalive' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_source_attach' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_source_remove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_source_set_callback' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strcmp0' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdupv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strv_length' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timeout_add' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_unix_socket_address_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_usleep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_variant_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_bitfield_from_enums' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strtol' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_is_eula_valid' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_is_online' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_category' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_details' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_distro_upgrade' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_error_code' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_eula_required' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_files' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_finished' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_frontend_socket' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_locale' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_role' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_transaction_flags' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_get_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_media_change_required' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_package' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_repo_detail' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_repo_signature_required' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_require_restart' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_allow_cancel' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_item_progress' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_locked' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_percentage' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_status' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_user_data' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_thread_create' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_update_detail' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_test_fail.so' architecture='elf-amd-x86_64' soname='libpk_backend_test_fail.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_depends_on' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_filters' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_update_detail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_updates' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_refresh_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_remove_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_required_by' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_resolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_update_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_upgrade_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_bitfield_from_enums' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_error_code' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_finished' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_test_nop.so' architecture='elf-amd-x86_64' soname='libpk_backend_test_nop.so'>
+    <elf-needed>
+      <dependency name='libglib-2.0.so.0'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_test_spawn.so' architecture='elf-amd-x86_64' soname='libpk_backend_test_spawn.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+      <dependency name='libgobject-2.0.so.0'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_start_job' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='g_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_log' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_object_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strjoinv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_filter_bitfield_to_string' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_error_code' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_allow_cancel' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_percentage' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_spawn_helper' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_spawn_is_busy' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_spawn_new' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_spawn_set_name' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libpk_backend_test_succeed.so' architecture='elf-amd-x86_64' soname='libpk_backend_test_succeed.so'>
+    <elf-needed>
+      <dependency name='libpackagekit-glib2.so.18'/>
+      <dependency name='libglib-2.0.so.0'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='pk_backend_cancel' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_depends_on' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_destroy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_download_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_categories' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_description' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_details_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_distro_upgrades' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_files_local' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_filters' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_mime_types' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_repo_list' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_update_detail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_get_updates' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_initialize' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_install_signature' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_refresh_cache' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_remove_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_enable' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_repo_set_data' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_required_by' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_resolve' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_details' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_files' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_groups' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_search_names' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_update_packages' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_upgrade_system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='pk_backend_what_provides' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__cxa_finalize' version='GLIBC_2.2.5' is-default-version='yes' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_strdupv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='g_timeout_add' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_bitfield_from_enums' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_finished' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='pk_backend_job_set_percentage' type='no-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+</abi-corpus-group>
