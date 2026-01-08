@@ -1,0 +1,1641 @@
+<abi-corpus-group version='2.4' architecture='elf-amd-x86_64'>
+  <abi-corpus version='2.4' path='libopeniscsiusr.so.0' architecture='elf-amd-x86_64' soname='libopeniscsiusr.so.0'>
+    <elf-needed>
+      <dependency name='libkmod.so.2'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='_iscsi_ifaces_get_from_sysfs' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='_iscsi_session_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='_sysfs_prop_get_u16' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='_sysfs_prop_get_u8' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_log_func_set' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_log_priority_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_log_priority_set' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_userdata_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_context_userdata_set' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_default_iface_setup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_dump_config' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_hwaddress_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_iname_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_ipaddress_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_name_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_netdev_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_port_speed_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_port_state_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_print_config' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_iface_transport_name_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_ifaces_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_ifaces_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_is_default_iface' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_log_priority_str' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_conn_address_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_conn_is_ipv6' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_conn_port_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_dump_config' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_iface_name_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_portal_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_print_config' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_target_name_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_node_tpgt_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_nodes_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_nodes_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_abort_tmo_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_address_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_iface_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_lu_reset_tmo_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_password_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_password_in_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_persistent_address_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_persistent_port_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_port_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_recovery_tmo_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_sid_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_target_name_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_tgt_reset_tmo_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_tpgt_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_username_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_session_username_in_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_sessions_free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_sessions_get' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='iscsi_strerror' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <elf-variable-symbols>
+      <elf-symbol name='_DEFAULT_IFACES' size='23416' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-variable-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='__asprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__assert_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__ctype_b_loc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__errno_location' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__fprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_sscanf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_strtoll' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_strtoul' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_strtoull' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__memset_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__snprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__strcat_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__vfprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='access' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='alphasort64' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='calloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fclose' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fgets' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fmemopen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fopen64' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='if_freenameindex' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='if_nameindex' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='ioctl' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_load_resources' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_new_from_name' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_probe_insert_module' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_unref' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_new' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_unref' version='LIBKMOD_5' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='link' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='mkdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='open64' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='read' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='realloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='realpath' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='regcomp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='regexec' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='regfree' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='scandir64' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='snprintf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='socket' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stat64' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strerror_r' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strlen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strrchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strsep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strstr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='unlink' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='usleep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stderr' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdout' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+    <abi-instr address-size='64' path='../libopeniscsiusr/session.c' comp-dir-path='/usr/src/debug/iscsi-initiator-utils-6.2.1.11-0.git4b3e853.el10.x86_64/redhat-linux-build' language='LANG_C99'>
+      <pointer-type-def type-id='type-id-1' size-in-bits='64' hash='e0b00e7b126abbdc' id='type-id-2'/>
+    </abi-instr>
+    <abi-instr address-size='64' path='../libopeniscsiusr/sysfs.c' comp-dir-path='/usr/src/debug/iscsi-initiator-utils-6.2.1.11-0.git4b3e853.el10.x86_64/redhat-linux-build' language='LANG_C99'>
+      <function-decl name='regcomp' filepath='/usr/include/regex.h' line='675' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='regcomp' hash='bdbf3377638022cc'>
+        <parameter type-id='type-id-3'/>
+        <parameter type-id='type-id-4'/>
+        <parameter type-id='type-id-5'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='regexec' filepath='/usr/include/regex.h' line='679' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='regexec' hash='1a81c3fd29efe8d1'>
+        <parameter type-id='type-id-6'/>
+        <parameter type-id='type-id-4'/>
+        <parameter type-id='type-id-7'/>
+        <parameter type-id='type-id-8'/>
+        <parameter type-id='type-id-5'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='regfree' filepath='/usr/include/regex.h' line='689' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='regfree' hash='e56ea95bd8adf742'>
+        <parameter type-id='type-id-9'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='strtoll' mangled-name='__isoc23_strtoll' filepath='/usr/include/stdlib.h' line='238' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='__isoc23_strtoll' hash='c3cbec51ff12a600'>
+        <parameter type-id='type-id-4'/>
+        <parameter type-id='type-id-11'/>
+        <parameter type-id='type-id-5'/>
+        <return type-id='type-id-12'/>
+      </function-decl>
+    </abi-instr>
+    <abi-instr address-size='64' path='&lt;artificial&gt;-10aa' comp-dir-path='/usr/src/debug/iscsi-initiator-utils-6.2.1.11-0.git4b3e853.el10.x86_64/redhat-linux-build' language='LANG_C99'>
+      <array-type-def dimensions='1' type-id='type-id-13' size-in-bits='192' hash='9904ddbe9e0e1da6' id='type-id-14'>
+        <subrange length='3' lower-bound='0' upper-bound='2' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='30d99d19f0f4b2ea' id='type-id-16'/>
+      </array-type-def>
+      <type-decl name='bool' size-in-bits='8' hash='5ba96bb22f4237fb' id='type-id-17'/>
+      <type-decl name='char' size-in-bits='8' hash='65b2d157027b431a' id='type-id-18'/>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='8200' hash='691bd710a7d02119' id='type-id-19'>
+        <subrange length='1025' lower-bound='0' upper-bound='1024' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='b562dd0dade4e2cb' id='type-id-20'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='8208' hash='ab49e10564db90a9' id='type-id-21'>
+        <subrange length='1026' lower-bound='0' upper-bound='1025' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='0a4d19a12f2abc51' id='type-id-22'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='128' hash='20e557d8b727a2ee' id='type-id-23'>
+        <subrange length='16' lower-bound='0' upper-bound='15' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='6c35b1e999eba398' id='type-id-24'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='144' hash='c7bcc48608a30e7b' id='type-id-25'>
+        <subrange length='18' lower-bound='0' upper-bound='17' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='5a7122fe4cd14ad7' id='type-id-26'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='8' hash='f7aed1c6cc6e7b3c' id='type-id-27'>
+        <subrange length='1' lower-bound='0' upper-bound='0' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='eba0a2b392137dcb' id='type-id-28'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='16400' hash='ba6cf5897ed7c38c' id='type-id-29'>
+        <subrange length='2050' lower-bound='0' upper-bound='2049' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='81b803afd4e413ba' id='type-id-30'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='160' hash='99641d293d1da856' id='type-id-31'>
+        <subrange length='20' lower-bound='0' upper-bound='19' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='1ca9e41140ea49be' id='type-id-32'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='1792' hash='6ed507bb73d52e47' id='type-id-33'>
+        <subrange length='224' lower-bound='0' upper-bound='223' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='13efbde50778ea2c' id='type-id-34'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='2048' hash='b1acd4e4c2ca8eab' id='type-id-35'>
+        <subrange length='256' lower-bound='0' upper-bound='255' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='5cb16198282e86c6' id='type-id-36'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='2056' hash='85a15a68e9db1393' id='type-id-37'>
+        <subrange length='257' lower-bound='0' upper-bound='256' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='28db190caf697622' id='type-id-38'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='256' hash='3e9fefcb964ef6b4' id='type-id-39'>
+        <subrange length='32' lower-bound='0' upper-bound='31' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='99f823ef025a9d75' id='type-id-40'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='520' hash='5b11e0ff30e6fbfa' id='type-id-41'>
+        <subrange length='65' lower-bound='0' upper-bound='64' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='ba3b86918ae00425' id='type-id-42'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-18' size-in-bits='640' hash='6063e77912eaf557' id='type-id-43'>
+        <subrange length='80' lower-bound='0' upper-bound='79' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='c587c34a0fdf1156' id='type-id-44'/>
+      </array-type-def>
+      <array-type-def dimensions='1' type-id='type-id-45' size-in-bits='187328' hash='1cbf124c30ee796c' id='type-id-46'>
+        <subrange length='2' lower-bound='0' upper-bound='1' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='95f31efc53154467' id='type-id-47'/>
+      </array-type-def>
+      <enum-decl name='digest_type' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='97' column='1' hash='0e8a45871a767812' id='type-id-48'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='DIGEST_NEVER' value='0'/>
+        <enumerator name='DIGEST_ALWAYS' value='1'/>
+        <enumerator name='DIGEST_PREFER_ON' value='2'/>
+        <enumerator name='DIGEST_PREFER_OFF' value='3'/>
+      </enum-decl>
+      <enum-decl name='discovery_type' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='77' column='1' hash='6a8c639acdf13d86' id='type-id-50'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='DISCOVERY_TYPE_SENDTARGETS' value='0'/>
+        <enumerator name='DISCOVERY_TYPE_ISNS' value='1'/>
+        <enumerator name='DISCOVERY_TYPE_OFFLOAD_SENDTARGETS' value='2'/>
+        <enumerator name='DISCOVERY_TYPE_SLP_NOT_IMPLEMENTED' value='3'/>
+        <enumerator name='DISCOVERY_TYPE_STATIC' value='4'/>
+        <enumerator name='DISCOVERY_TYPE_FW' value='5'/>
+      </enum-decl>
+      <enum-decl name='init_scan_type' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='92' column='1' hash='a8ad5566aa8d3ee7' id='type-id-51'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='INIT_SCAN_MANUAL' value='0'/>
+        <enumerator name='INIT_SCAN_AUTO' value='1'/>
+      </enum-decl>
+      <enum-decl name='iscsi_auth_method' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='56' column='1' hash='e7efeead2db1b249' id='type-id-52'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='ISCSI_AUTH_METHOD_NONE' value='0'/>
+        <enumerator name='ISCSI_AUTH_METHOD_CHAP' value='1'/>
+      </enum-decl>
+      <enum-decl name='iscsi_startup_type' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='71' column='1' hash='a6e8f9a75a48d019' id='type-id-53'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='ISCSI_STARTUP_MANUAL' value='0'/>
+        <enumerator name='ISCSI_STARTUP_AUTOMATIC' value='1'/>
+        <enumerator name='ISCSI_STARTUP_ONBOOT' value='2'/>
+      </enum-decl>
+      <enum-decl name='leading_login_type' size-in-bits='32' alignment-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='87' column='1' hash='7912d97342a25b34' id='type-id-54'>
+        <underlying-type type-id='type-id-49'/>
+        <enumerator name='LEADING_LOGIN_NO' value='0'/>
+        <enumerator name='LEADING_LOGIN_YES' value='1'/>
+      </enum-decl>
+      <type-decl name='int' size-in-bits='32' hash='09d17c08f594edc7' id='type-id-5'/>
+      <type-decl name='long int' size-in-bits='64' hash='b119fe0931d2ee10#2' id='type-id-55'/>
+      <type-decl name='long long int' size-in-bits='64' hash='5ae7f9eec1fc43d6#3' id='type-id-12'/>
+      <type-decl name='signed char' size-in-bits='8' hash='3c595c3350588f18' id='type-id-56'/>
+      <class-decl name='_IO_FILE' is-struct='yes' visibility='default' size-in-bits='1728' filepath='/usr/include/bits/types/struct_FILE.h' line='49' column='1' hash='54bf40f701b4847a' id='type-id-57'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='_flags' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='51' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='_IO_read_ptr' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='54' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='_IO_read_end' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='55' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='_IO_read_base' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='56' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='_IO_write_base' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='57' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='_IO_write_ptr' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='58' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='_IO_write_end' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='59' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='_IO_buf_base' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='60' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='512'>
+          <var-decl name='_IO_buf_end' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='61' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='_IO_save_base' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='64' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='640'>
+          <var-decl name='_IO_backup_base' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='65' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='_IO_save_end' type-id='type-id-58' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='66' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='768'>
+          <var-decl name='_markers' type-id='type-id-59' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='68' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='832'>
+          <var-decl name='_chain' type-id='type-id-60' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='70' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='896'>
+          <var-decl name='_fileno' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='72' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='928'>
+          <var-decl name='_flags2' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='73' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='960'>
+          <var-decl name='_old_offset' type-id='type-id-61' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='74' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1024'>
+          <var-decl name='_cur_column' type-id='type-id-62' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='77' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1040'>
+          <var-decl name='_vtable_offset' type-id='type-id-56' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='78' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1048'>
+          <var-decl name='_shortbuf' type-id='type-id-27' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='79' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1088'>
+          <var-decl name='_lock' type-id='type-id-63' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='81' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1152'>
+          <var-decl name='_offset' type-id='type-id-64' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='89' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1216'>
+          <var-decl name='_codecvt' type-id='type-id-65' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='91' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1280'>
+          <var-decl name='_wide_data' type-id='type-id-66' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='92' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1344'>
+          <var-decl name='_freeres_list' type-id='type-id-60' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='93' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1408'>
+          <var-decl name='_freeres_buf' type-id='type-id-67' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='94' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1472'>
+          <var-decl name='__pad5' type-id='type-id-7' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='95' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1536'>
+          <var-decl name='_mode' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='96' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='1568'>
+          <var-decl name='_unused2' type-id='type-id-31' visibility='default' filepath='/usr/include/bits/types/struct_FILE.h' line='98' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='__va_list_tag' is-struct='yes' visibility='default' size-in-bits='192' hash='3cf0fd8284404e34' id='type-id-68'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='gp_offset' type-id='type-id-69' visibility='default'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='fp_offset' type-id='type-id-69' visibility='default'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='overflow_arg_area' type-id='type-id-67' visibility='default'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='reg_save_area' type-id='type-id-67' visibility='default'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='_eth_if' is-struct='yes' visibility='default' size-in-bits='384' filepath='../libopeniscsiusr/misc.h' line='109' column='1' hash='e79ebb58cc23b95e' id='type-id-70'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='driver_name' type-id='type-id-39' visibility='default' filepath='../libopeniscsiusr/misc.h' line='110' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='if_name' type-id='type-id-23' visibility='default' filepath='../libopeniscsiusr/misc.h' line='111' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='dirent' is-struct='yes' visibility='default' size-in-bits='2240' filepath='/usr/include/bits/dirent.h' line='22' column='1' hash='f8f1acd4a88a2190' id='type-id-71'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='d_ino' type-id='type-id-72' visibility='default' filepath='/usr/include/bits/dirent.h' line='28' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='d_off' type-id='type-id-64' visibility='default' filepath='/usr/include/bits/dirent.h' line='29' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='d_reclen' type-id='type-id-62' visibility='default' filepath='/usr/include/bits/dirent.h' line='31' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='144'>
+          <var-decl name='d_type' type-id='type-id-73' visibility='default' filepath='/usr/include/bits/dirent.h' line='32' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='152'>
+          <var-decl name='d_name' type-id='type-id-35' visibility='default' filepath='/usr/include/bits/dirent.h' line='33' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='idbm' is-struct='yes' visibility='default' size-in-bits='32' filepath='../libopeniscsiusr/idbm.h' line='52' column='1' hash='b02b5730614efd52' id='type-id-74'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='refs' type-id='type-id-5' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='53' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='if_nameindex' is-struct='yes' visibility='default' size-in-bits='128' filepath='/usr/include/net/if.h' line='33' column='1' hash='f66afe9e49e1b84d' id='type-id-75'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='if_index' type-id='type-id-69' visibility='default' filepath='/usr/include/net/if.h' line='35' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='if_name' type-id='type-id-58' visibility='default' filepath='/usr/include/net/if.h' line='36' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_auth_config' is-struct='yes' visibility='default' size-in-bits='8448' filepath='../libopeniscsiusr/idbm.h' line='108' column='1' hash='02afa252189916fc' id='type-id-76'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='authmethod' type-id='type-id-52' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='109' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='username' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='110' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='2080'>
+          <var-decl name='password' type-id='type-id-77' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='111' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='4128'>
+          <var-decl name='password_length' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='112' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='4160'>
+          <var-decl name='username_in' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='113' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='6208'>
+          <var-decl name='password_in' type-id='type-id-77' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='114' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8256'>
+          <var-decl name='password_in_length' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='115' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8288'>
+          <var-decl name='chap_algs' type-id='type-id-79' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='116' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_conn' is-struct='yes' visibility='default' size-in-bits='9152' filepath='../libopeniscsiusr/idbm.h' line='170' column='1' hash='0bdc3e5fcb93ad12' id='type-id-80'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='startup' type-id='type-id-53' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='171' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='address' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='172' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8256'>
+          <var-decl name='port' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='173' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8320'>
+          <var-decl name='tcp' type-id='type-id-82' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='174' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8448'>
+          <var-decl name='tmo' type-id='type-id-83' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='175' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8832'>
+          <var-decl name='op_cfg' type-id='type-id-84' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='176' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='9088'>
+          <var-decl name='is_ipv6' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='177' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_conn_op_cfg' is-struct='yes' visibility='default' size-in-bits='256' filepath='../libopeniscsiusr/idbm.h' line='161' column='1' hash='f9fb08943a5bdf7d' id='type-id-84'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='MaxRecvDataSegmentLength' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='162' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='MaxXmitDataSegmentLength' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='163' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='HeaderDigest' type-id='type-id-48' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='164' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='160'>
+          <var-decl name='DataDigest' type-id='type-id-48' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='165' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='IFMarker' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='166' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='200'>
+          <var-decl name='OFMarker' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='167' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_conn_tmo_cfg' is-struct='yes' visibility='default' size-in-bits='384' filepath='../libopeniscsiusr/idbm.h' line='152' column='1' hash='73f898936b5c9620' id='type-id-83'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='login_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='153' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='logout_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='154' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='auth_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='155' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='active_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='156' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='noop_out_interval' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='157' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='noop_out_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='158' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_context' is-struct='yes' visibility='default' size-in-bits='256' filepath='../libopeniscsiusr/context.h' line='25' column='1' hash='6c6cd664b91a5c39' id='type-id-86'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='log_func' type-id='type-id-87' visibility='default' filepath='../libopeniscsiusr/context.h' line='26' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='log_priority' type-id='type-id-5' visibility='default' filepath='../libopeniscsiusr/context.h' line='29' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='userdata' type-id='type-id-67' visibility='default' filepath='../libopeniscsiusr/context.h' line='30' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='db' type-id='type-id-88' visibility='default' filepath='../libopeniscsiusr/context.h' line='31' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_error_tmo_cfg' is-struct='yes' visibility='default' size-in-bits='256' filepath='../libopeniscsiusr/idbm.h' line='141' column='1' hash='6bd4a89b081f0f4e' id='type-id-89'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='abort_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='142' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='host_reset_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='143' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='lu_reset_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='144' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='tgt_reset_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='145' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_iface' is-struct='yes' visibility='default' size-in-bits='93664' filepath='../libopeniscsiusr/iface.h' line='45' column='1' hash='f70dc39510c5057d' id='type-id-90'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='name' type-id='type-id-41' visibility='default' filepath='../libopeniscsiusr/iface.h' line='47' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='544'>
+          <var-decl name='iface_num' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='48' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='netdev' type-id='type-id-23' visibility='default' filepath='../libopeniscsiusr/iface.h' line='50' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='ipaddress' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='51' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8904'>
+          <var-decl name='subnet_mask' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='52' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='17104'>
+          <var-decl name='gateway' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='53' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='25304'>
+          <var-decl name='bootproto' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='54' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='25944'>
+          <var-decl name='ipv6_linklocal' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='55' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='34144'>
+          <var-decl name='ipv6_router' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='56' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='42344'>
+          <var-decl name='ipv6_autocfg' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='57' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='50544'>
+          <var-decl name='linklocal_autocfg' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='58' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='58744'>
+          <var-decl name='router_autocfg' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/iface.h' line='59' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='66944'>
+          <var-decl name='prefix_len' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='60' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='66960'>
+          <var-decl name='vlan_id' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/iface.h' line='68' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='66976'>
+          <var-decl name='vlan_priority' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='69' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='66984'>
+          <var-decl name='vlan_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='70' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='67624'>
+          <var-decl name='state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='71' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='68272'>
+          <var-decl name='mtu' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/iface.h' line='73' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='68288'>
+          <var-decl name='port' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/iface.h' line='74' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='68304'>
+          <var-decl name='delayed_ack' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='75' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='68944'>
+          <var-decl name='nagle' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='76' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='69584'>
+          <var-decl name='tcp_wsf_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='77' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='70224'>
+          <var-decl name='tcp_wsf' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='78' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='70232'>
+          <var-decl name='tcp_timer_scale' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='79' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='70240'>
+          <var-decl name='tcp_timestamp' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='80' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='70880'>
+          <var-decl name='dhcp_dns' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='81' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='71520'>
+          <var-decl name='dhcp_slp_da' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='82' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='72160'>
+          <var-decl name='tos_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='83' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='72800'>
+          <var-decl name='tos' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='84' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='72808'>
+          <var-decl name='gratuitous_arp' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='85' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='73448'>
+          <var-decl name='dhcp_alt_client_id_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='86' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='74088'>
+          <var-decl name='dhcp_alt_client_id' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='87' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='74728'>
+          <var-decl name='dhcp_req_vendor_id_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='88' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='75368'>
+          <var-decl name='dhcp_vendor_id_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='89' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='76008'>
+          <var-decl name='dhcp_vendor_id' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='90' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='76648'>
+          <var-decl name='dhcp_learn_iqn' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='91' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='77288'>
+          <var-decl name='fragmentation' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='92' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='77928'>
+          <var-decl name='incoming_forwarding' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='93' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='78568'>
+          <var-decl name='ttl' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='94' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='78576'>
+          <var-decl name='gratuitous_neighbor_adv' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='95' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='79216'>
+          <var-decl name='redirect' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='96' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='79856'>
+          <var-decl name='mld' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='97' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80512'>
+          <var-decl name='flow_label' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='98' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80544'>
+          <var-decl name='traffic_class' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='99' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80576'>
+          <var-decl name='hop_limit' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='100' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80608'>
+          <var-decl name='nd_reachable_tmo' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='101' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80640'>
+          <var-decl name='nd_rexmit_time' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='102' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80672'>
+          <var-decl name='nd_stale_tmo' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='103' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80704'>
+          <var-decl name='dup_addr_detect_cnt' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='104' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80736'>
+          <var-decl name='router_adv_link_mtu' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='105' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80768'>
+          <var-decl name='def_task_mgmt_tmo' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/iface.h' line='106' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='80784'>
+          <var-decl name='header_digest' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='107' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='81424'>
+          <var-decl name='data_digest' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='108' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='82064'>
+          <var-decl name='immediate_data' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='109' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='82704'>
+          <var-decl name='initial_r2t' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='110' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='83344'>
+          <var-decl name='data_seq_inorder' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='111' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='83984'>
+          <var-decl name='data_pdu_inorder' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='112' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84624'>
+          <var-decl name='erl' type-id='type-id-91' visibility='default' filepath='../libopeniscsiusr/iface.h' line='113' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84640'>
+          <var-decl name='max_recv_dlength' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='114' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84672'>
+          <var-decl name='first_burst_len' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='115' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84704'>
+          <var-decl name='max_out_r2t' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/iface.h' line='116' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84736'>
+          <var-decl name='max_burst_len' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/iface.h' line='117' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='84768'>
+          <var-decl name='chap_auth' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='118' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='85408'>
+          <var-decl name='bidi_chap' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='119' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='86048'>
+          <var-decl name='strict_login_comp' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='120' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='86688'>
+          <var-decl name='discovery_auth' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='121' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='87328'>
+          <var-decl name='discovery_logout' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='122' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='87968'>
+          <var-decl name='port_state' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='123' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='88608'>
+          <var-decl name='port_speed' type-id='type-id-43' visibility='default' filepath='../libopeniscsiusr/iface.h' line='124' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='89248'>
+          <var-decl name='hwaddress' type-id='type-id-25' visibility='default' filepath='../libopeniscsiusr/iface.h' line='129' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='89392'>
+          <var-decl name='transport_name' type-id='type-id-23' visibility='default' filepath='../libopeniscsiusr/iface.h' line='130' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='89520'>
+          <var-decl name='alias' type-id='type-id-37' visibility='default' filepath='../libopeniscsiusr/iface.h' line='135' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='91576'>
+          <var-decl name='iname' type-id='type-id-37' visibility='default' filepath='../libopeniscsiusr/iface.h' line='136' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='93632'>
+          <var-decl name='is_ipv6' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/iface.h' line='137' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_node' is-struct='yes' visibility='default' size-in-bits='146048' filepath='../libopeniscsiusr/node.h' line='33' column='1' hash='b8e8aa7fc4c67a44' id='type-id-93'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='target_name' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/node.h' line='34' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='2048'>
+          <var-decl name='tpgt' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/node.h' line='35' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='2080'>
+          <var-decl name='startup' type-id='type-id-53' visibility='default' filepath='../libopeniscsiusr/node.h' line='36' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='2112'>
+          <var-decl name='leading_login' type-id='type-id-54' visibility='default' filepath='../libopeniscsiusr/node.h' line='37' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='2176'>
+          <var-decl name='session' type-id='type-id-94' visibility='default' filepath='../libopeniscsiusr/node.h' line='38' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18496'>
+          <var-decl name='conn' type-id='type-id-80' visibility='default' filepath='../libopeniscsiusr/node.h' line='39' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='27648'>
+          <var-decl name='iface' type-id='type-id-90' visibility='default' filepath='../libopeniscsiusr/node.h' line='40' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='121312'>
+          <var-decl name='disc_type' type-id='type-id-50' visibility='default' filepath='../libopeniscsiusr/node.h' line='41' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='121344'>
+          <var-decl name='disc_address' type-id='type-id-19' visibility='default' filepath='../libopeniscsiusr/node.h' line='42' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='129568'>
+          <var-decl name='disc_port' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/node.h' line='43' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='129600'>
+          <var-decl name='portal' type-id='type-id-29' visibility='default' filepath='../libopeniscsiusr/node.h' line='44' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_session' is-struct='yes' visibility='default' size-in-bits='26752' filepath='../libopeniscsiusr/session.c' line='53' column='1' hash='6ffff9197658c8a1' id='type-id-95'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='sid' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/session.c' line='54' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='persistent_address' type-id='type-id-21' visibility='default' filepath='../libopeniscsiusr/session.c' line='59' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8256'>
+          <var-decl name='persistent_port' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='60' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8288'>
+          <var-decl name='target_name' type-id='type-id-33' visibility='default' filepath='../libopeniscsiusr/session.c' line='61' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='10080'>
+          <var-decl name='username' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/session.c' line='62' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='12128'>
+          <var-decl name='password' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/session.c' line='63' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='14176'>
+          <var-decl name='username_in' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/session.c' line='64' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='16224'>
+          <var-decl name='password_in' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/session.c' line='65' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18272'>
+          <var-decl name='recovery_tmo' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='66' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18304'>
+          <var-decl name='lu_reset_tmo' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='69' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18336'>
+          <var-decl name='tgt_reset_tmo' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='72' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18368'>
+          <var-decl name='abort_tmo' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='75' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18400'>
+          <var-decl name='tpgt' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='78' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='18432'>
+          <var-decl name='address' type-id='type-id-21' visibility='default' filepath='../libopeniscsiusr/session.c' line='81' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='26656'>
+          <var-decl name='port' type-id='type-id-81' visibility='default' filepath='../libopeniscsiusr/session.c' line='83' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='26688'>
+          <var-decl name='iface' type-id='type-id-96' visibility='default' filepath='../libopeniscsiusr/session.c' line='84' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_session_idbm' is-struct='yes' visibility='default' size-in-bits='16320' filepath='../libopeniscsiusr/idbm.h' line='200' column='1' hash='64df5c03625b7462' id='type-id-94'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='initial_cmdsn' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='201' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='reopen_max' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='202' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='initial_login_retry_max' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='203' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='xmit_thread_priority' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='204' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='cmds_max' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='205' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='272'>
+          <var-decl name='queue_depth' type-id='type-id-92' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='206' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='nr_sessions' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='207' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='scan' type-id='type-id-51' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='208' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='416'>
+          <var-decl name='auth' type-id='type-id-76' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='209' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8896'>
+          <var-decl name='tmo' type-id='type-id-97' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='210' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='8960'>
+          <var-decl name='err_tmo' type-id='type-id-89' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='211' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='9216'>
+          <var-decl name='op_cfg' type-id='type-id-98' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='212' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='9984'>
+          <var-decl name='se' type-id='type-id-99' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='213' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='10048'>
+          <var-decl name='sid' type-id='type-id-78' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='214' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='10080'>
+          <var-decl name='multiple' type-id='type-id-73' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='219' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='10088'>
+          <var-decl name='boot_root' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='220' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='12136'>
+          <var-decl name='boot_nic' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='221' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='14184'>
+          <var-decl name='boot_target' type-id='type-id-35' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='222' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='16256'>
+          <var-decl name='conn_reopen_log_freq' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='223' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_session_op_cfg' is-struct='yes' visibility='default' size-in-bits='768' filepath='../libopeniscsiusr/idbm.h' line='184' column='1' hash='71065e0571d93b4a' id='type-id-98'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='DataPDUInOrder' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='185' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='DataSequenceInOrder' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='186' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='protocol' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='187' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='InitialR2T' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='188' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='200'>
+          <var-decl name='ImmediateData' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='189' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='FirstBurstLength' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='190' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='MaxBurstLength' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='191' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='DefaultTime2Wait' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='192' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='DefaultTime2Retain' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='193' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='512'>
+          <var-decl name='MaxConnections' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='194' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='MaxOutstandingR2T' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='195' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='640'>
+          <var-decl name='ERL' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='196' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='FastAbort' type-id='type-id-17' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='197' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_session_tmo_cfg' is-struct='yes' visibility='default' size-in-bits='64' filepath='../libopeniscsiusr/idbm.h' line='133' column='1' hash='8c9370e2324121f4' id='type-id-97'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='replacement_timeout' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='134' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='iscsi_tcp_config' is-struct='yes' visibility='default' size-in-bits='128' filepath='../libopeniscsiusr/idbm.h' line='123' column='1' hash='1e5caa146a84bf68' id='type-id-82'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='window_size' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='124' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='type_of_service' type-id='type-id-85' visibility='default' filepath='../libopeniscsiusr/idbm.h' line='125' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='re_pattern_buffer' is-struct='yes' visibility='default' size-in-bits='512' filepath='/usr/include/regex.h' line='413' column='1' hash='d295f354fbd18ba1' id='type-id-100'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='buffer' type-id='type-id-101' visibility='default' filepath='/usr/include/regex.h' line='417' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='allocated' type-id='type-id-102' visibility='default' filepath='/usr/include/regex.h' line='420' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='used' type-id='type-id-102' visibility='default' filepath='/usr/include/regex.h' line='423' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='syntax' type-id='type-id-103' visibility='default' filepath='/usr/include/regex.h' line='426' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='fastmap' type-id='type-id-58' visibility='default' filepath='/usr/include/regex.h' line='431' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='translate' type-id='type-id-104' visibility='default' filepath='/usr/include/regex.h' line='437' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='re_nsub' type-id='type-id-7' visibility='default' filepath='/usr/include/regex.h' line='440' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='can_be_null' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='446' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='449'>
+          <var-decl name='regs_allocated' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='457' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='451'>
+          <var-decl name='fastmap_accurate' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='461' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='452'>
+          <var-decl name='no_sub' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='465' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='453'>
+          <var-decl name='not_bol' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='469' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='454'>
+          <var-decl name='not_eol' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='472' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='455'>
+          <var-decl name='newline_anchor' type-id='type-id-69' visibility='default' filepath='/usr/include/regex.h' line='475' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='regmatch_t' is-struct='yes' naming-typedef-id='type-id-105' visibility='default' size-in-bits='64' filepath='/usr/include/regex.h' line='517' column='1' hash='1426f4a98007133a' id='type-id-106'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='rm_so' type-id='type-id-107' visibility='default' filepath='/usr/include/regex.h' line='519' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='32'>
+          <var-decl name='rm_eo' type-id='type-id-107' visibility='default' filepath='/usr/include/regex.h' line='520' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='stat' is-struct='yes' visibility='default' size-in-bits='1152' filepath='/usr/include/bits/struct_stat.h' line='26' column='1' hash='4f24305487cf2e09' id='type-id-108'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='st_dev' type-id='type-id-109' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='31' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='st_ino' type-id='type-id-110' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='36' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='128'>
+          <var-decl name='st_nlink' type-id='type-id-111' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='44' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='192'>
+          <var-decl name='st_mode' type-id='type-id-112' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='45' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='224'>
+          <var-decl name='st_uid' type-id='type-id-113' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='47' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='256'>
+          <var-decl name='st_gid' type-id='type-id-114' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='48' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='288'>
+          <var-decl name='__pad0' type-id='type-id-5' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='50' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='320'>
+          <var-decl name='st_rdev' type-id='type-id-109' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='52' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='384'>
+          <var-decl name='st_size' type-id='type-id-61' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='57' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='448'>
+          <var-decl name='st_blksize' type-id='type-id-115' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='61' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='512'>
+          <var-decl name='st_blocks' type-id='type-id-116' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='63' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='576'>
+          <var-decl name='st_atim' type-id='type-id-117' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='74' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='704'>
+          <var-decl name='st_mtim' type-id='type-id-117' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='75' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='832'>
+          <var-decl name='st_ctim' type-id='type-id-117' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='76' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='960'>
+          <var-decl name='__glibc_reserved' type-id='type-id-14' visibility='default' filepath='/usr/include/bits/struct_stat.h' line='89' column='1'/>
+        </data-member>
+      </class-decl>
+      <class-decl name='timespec' is-struct='yes' visibility='default' size-in-bits='128' filepath='/usr/include/bits/types/struct_timespec.h' line='11' column='1' hash='7451f9a3207df4f1' id='type-id-117'>
+        <data-member access='public' layout-offset-in-bits='0'>
+          <var-decl name='tv_sec' type-id='type-id-118' visibility='default' filepath='/usr/include/bits/types/struct_timespec.h' line='16' column='1'/>
+        </data-member>
+        <data-member access='public' layout-offset-in-bits='64'>
+          <var-decl name='tv_nsec' type-id='type-id-13' visibility='default' filepath='/usr/include/bits/types/struct_timespec.h' line='21' column='1'/>
+        </data-member>
+      </class-decl>
+      <typedef-decl name='FILE' type-id='type-id-57' size-in-bits='1728' filepath='/usr/include/bits/types/FILE.h' line='7' column='1' id='type-id-119'/>
+      <typedef-decl name='_IO_lock_t' type-id='type-id-10' filepath='/usr/include/bits/types/struct_FILE.h' line='43' column='1' id='type-id-120'/>
+      <typedef-decl name='__blkcnt_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='180' column='1' hash='b119fe0931d2ee10' id='type-id-116'/>
+      <typedef-decl name='__blksize_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='175' column='1' hash='b119fe0931d2ee10' id='type-id-115'/>
+      <typedef-decl name='__dev_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/bits/types.h' line='145' column='1' hash='8fdc5eea2983a729' id='type-id-109'/>
+      <typedef-decl name='__gid_t' type-id='type-id-69' size-in-bits='32' filepath='/usr/include/bits/types.h' line='147' column='1' hash='e66b43f97c38e87a' id='type-id-114'/>
+      <typedef-decl name='__ino64_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/bits/types.h' line='149' column='1' hash='8fdc5eea2983a729' id='type-id-72'/>
+      <typedef-decl name='__ino_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/bits/types.h' line='148' column='1' hash='8fdc5eea2983a729' id='type-id-110'/>
+      <typedef-decl name='__int32_t' type-id='type-id-5' size-in-bits='32' filepath='/usr/include/bits/types.h' line='41' column='1' hash='09d17c08f594edc7' id='type-id-121'/>
+      <typedef-decl name='__int64_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='44' column='1' hash='b119fe0931d2ee10' id='type-id-122'/>
+      <typedef-decl name='__mode_t' type-id='type-id-69' size-in-bits='32' filepath='/usr/include/bits/types.h' line='150' column='1' hash='e66b43f97c38e87a' id='type-id-112'/>
+      <typedef-decl name='__nlink_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/bits/types.h' line='151' column='1' hash='8fdc5eea2983a729' id='type-id-111'/>
+      <typedef-decl name='__off64_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='153' column='1' hash='b119fe0931d2ee10' id='type-id-64'/>
+      <typedef-decl name='__off_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='152' column='1' hash='b119fe0931d2ee10' id='type-id-61'/>
+      <typedef-decl name='__re_long_size_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/regex.h' line='56' column='1' hash='8fdc5eea2983a729' id='type-id-102'/>
+      <typedef-decl name='__ssize_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='194' column='1' hash='b119fe0931d2ee10' id='type-id-123'/>
+      <typedef-decl name='__syscall_slong_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='197' column='1' hash='b119fe0931d2ee10' id='type-id-13'/>
+      <typedef-decl name='__time_t' type-id='type-id-55' size-in-bits='64' filepath='/usr/include/bits/types.h' line='160' column='1' hash='b119fe0931d2ee10' id='type-id-118'/>
+      <typedef-decl name='__uid_t' type-id='type-id-69' size-in-bits='32' filepath='/usr/include/bits/types.h' line='146' column='1' hash='e66b43f97c38e87a' id='type-id-113'/>
+      <typedef-decl name='__uint16_t' type-id='type-id-62' size-in-bits='16' filepath='/usr/include/bits/types.h' line='40' column='1' hash='d7723bb93a30b11d' id='type-id-124'/>
+      <typedef-decl name='__uint32_t' type-id='type-id-69' size-in-bits='32' filepath='/usr/include/bits/types.h' line='42' column='1' hash='e66b43f97c38e87a' id='type-id-125'/>
+      <typedef-decl name='__uint8_t' type-id='type-id-73' size-in-bits='8' filepath='/usr/include/bits/types.h' line='38' column='1' hash='6ebac62b3366db68' id='type-id-126'/>
+      <typedef-decl name='__useconds_t' type-id='type-id-69' size-in-bits='32' filepath='/usr/include/bits/types.h' line='161' column='1' hash='e66b43f97c38e87a' id='type-id-127'/>
+      <typedef-decl name='int32_t' type-id='type-id-121' size-in-bits='32' filepath='/usr/include/bits/stdint-intn.h' line='26' column='1' hash='09d17c08f594edc7' id='type-id-81'/>
+      <typedef-decl name='int64_t' type-id='type-id-122' size-in-bits='64' filepath='/usr/include/bits/stdint-intn.h' line='27' column='1' hash='b119fe0931d2ee10' id='type-id-85'/>
+      <typedef-decl name='reg_syntax_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/include/regex.h' line='72' column='1' hash='8fdc5eea2983a729' id='type-id-103'/>
+      <typedef-decl name='regex_t' type-id='type-id-100' size-in-bits='512' filepath='/usr/include/regex.h' line='478' column='1' id='type-id-128'/>
+      <typedef-decl name='regmatch_t' type-id='type-id-106' size-in-bits='64' filepath='/usr/include/regex.h' line='521' column='1' id='type-id-105'/>
+      <typedef-decl name='regoff_t' type-id='type-id-5' size-in-bits='32' filepath='/usr/include/regex.h' line='490' column='1' hash='09d17c08f594edc7' id='type-id-107'/>
+      <typedef-decl name='size_t' type-id='type-id-15' size-in-bits='64' filepath='/usr/lib/gcc/x86_64-redhat-linux/14/include/stddef.h' line='214' column='1' hash='8fdc5eea2983a729' id='type-id-7'/>
+      <typedef-decl name='ssize_t' type-id='type-id-123' size-in-bits='64' filepath='/usr/include/sys/types.h' line='108' column='1' hash='b119fe0931d2ee10' id='type-id-129'/>
+      <typedef-decl name='uint16_t' type-id='type-id-124' size-in-bits='16' filepath='/usr/include/bits/stdint-uintn.h' line='25' column='1' hash='d7723bb93a30b11d' id='type-id-92'/>
+      <typedef-decl name='uint32_t' type-id='type-id-125' size-in-bits='32' filepath='/usr/include/bits/stdint-uintn.h' line='26' column='1' hash='e66b43f97c38e87a' id='type-id-78'/>
+      <typedef-decl name='uint8_t' type-id='type-id-126' size-in-bits='8' filepath='/usr/include/bits/stdint-uintn.h' line='24' column='1' hash='6ebac62b3366db68' id='type-id-91'/>
+      <type-decl name='unnamed-enum-underlying-type-32' size-in-bits='32' alignment-in-bits='32' is-anonymous='yes' hash='5181a58e665b3619' id='type-id-49'/>
+      <type-decl name='unsigned char' size-in-bits='8' hash='6ebac62b3366db68' id='type-id-73'/>
+      <array-type-def dimensions='1' type-id='type-id-73' size-in-bits='2048' hash='11dd84713e685d57' id='type-id-77'>
+        <subrange length='256' lower-bound='0' upper-bound='255' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='5cb16198282e86c6' id='type-id-36'/>
+      </array-type-def>
+      <type-decl name='unsigned int' size-in-bits='32' hash='e66b43f97c38e87a' id='type-id-69'/>
+      <array-type-def dimensions='1' type-id='type-id-69' size-in-bits='160' hash='ebb9d38d896db260' id='type-id-79'>
+        <subrange length='5' lower-bound='0' upper-bound='4' type-id='type-id-15' size-in-bits='64' is-anonymous='yes' hash='5aa5cef1e1be46c9' id='type-id-130'/>
+      </array-type-def>
+      <type-decl name='unsigned long int' size-in-bits='64' hash='8fdc5eea2983a729#2' id='type-id-15'/>
+      <type-decl name='unsigned long long int' size-in-bits='64' hash='ebdfc4685a1e82df#3' id='type-id-131'/>
+      <type-decl name='unsigned short int' size-in-bits='16' hash='d7723bb93a30b11d#4' id='type-id-62'/>
+      <pointer-type-def type-id='type-id-119' size-in-bits='64' hash='4cdc26b379a5c62d' id='type-id-132'/>
+      <qualified-type-def type-id='type-id-132' restrict='yes' hash='6a2cf982d0fba87f' id='type-id-133'/>
+      <pointer-type-def type-id='type-id-57' size-in-bits='64' hash='071f36dcbe00ad00' id='type-id-60'/>
+      <pointer-type-def type-id='type-id-68' size-in-bits='64' hash='39fc40d7ba4ca689' id='type-id-134'/>
+      <pointer-type-def type-id='type-id-70' size-in-bits='64' hash='11aa86cc71b3021c' id='type-id-135'/>
+      <pointer-type-def type-id='type-id-135' size-in-bits='64' hash='4564571065c2eff5' id='type-id-136'/>
+      <pointer-type-def type-id='type-id-136' size-in-bits='64' hash='dbaf7f3ed3280b9c' id='type-id-137'/>
+      <pointer-type-def type-id='type-id-18' size-in-bits='64' hash='e533f42d1dd4942c' id='type-id-58'/>
+      <qualified-type-def type-id='type-id-58' restrict='yes' hash='566dfacc48804f50' id='type-id-138'/>
+      <pointer-type-def type-id='type-id-58' size-in-bits='64' hash='a93039fe023ed77b' id='type-id-139'/>
+      <qualified-type-def type-id='type-id-139' restrict='yes' hash='b04f089b5ae14a6d' id='type-id-11'/>
+      <pointer-type-def type-id='type-id-139' size-in-bits='64' hash='1da04ce8504cf80f' id='type-id-140'/>
+      <qualified-type-def type-id='type-id-18' const='yes' hash='3e50fd33f9bb78d9' id='type-id-141'/>
+      <pointer-type-def type-id='type-id-141' size-in-bits='64' hash='c44743f354f6a443' id='type-id-142'/>
+      <qualified-type-def type-id='type-id-142' const='yes' hash='ec42cf78a9d93a8c' id='type-id-143'/>
+      <pointer-type-def type-id='type-id-143' size-in-bits='64' hash='b529075cb120abc3' id='type-id-144'/>
+      <qualified-type-def type-id='type-id-142' restrict='yes' hash='b7d5472019e79b5f' id='type-id-4'/>
+      <qualified-type-def type-id='type-id-71' const='yes' hash='b143c544200d6282' id='type-id-145'/>
+      <pointer-type-def type-id='type-id-145' size-in-bits='64' hash='311aaaf1436643f5' id='type-id-146'/>
+      <pointer-type-def type-id='type-id-146' size-in-bits='64' hash='f37364af435e0e5f' id='type-id-147'/>
+      <qualified-type-def type-id='type-id-90' const='yes' hash='531873ff75477468' id='type-id-45'/>
+      <qualified-type-def type-id='type-id-128' const='yes' hash='3d1ef247ff052f79' id='type-id-148'/>
+      <pointer-type-def type-id='type-id-148' size-in-bits='64' hash='c8f842100b09a692' id='type-id-149'/>
+      <qualified-type-def type-id='type-id-149' restrict='yes' hash='eac1dbf9b49900a1' id='type-id-6'/>
+      <qualified-type-def type-id='type-id-62' const='yes' hash='8f60dd2f0b8834b6' id='type-id-150'/>
+      <pointer-type-def type-id='type-id-150' size-in-bits='64' hash='7da4750c0c4a7ea5' id='type-id-151'/>
+      <pointer-type-def type-id='type-id-151' size-in-bits='64' hash='fd89690d624a6590' id='type-id-152'/>
+      <pointer-type-def type-id='type-id-71' size-in-bits='64' hash='1ce54f87b39780f9' id='type-id-153'/>
+      <pointer-type-def type-id='type-id-153' size-in-bits='64' hash='496c47c465b9a9fd' id='type-id-154'/>
+      <pointer-type-def type-id='type-id-154' size-in-bits='64' hash='26966bd53ce74108' id='type-id-155'/>
+      <qualified-type-def type-id='type-id-155' restrict='yes' hash='1d50c96c2442b45f' id='type-id-156'/>
+      <pointer-type-def type-id='type-id-74' size-in-bits='64' hash='abb9191ce769dcc6' id='type-id-88'/>
+      <pointer-type-def type-id='type-id-75' size-in-bits='64' hash='5022abedcf9323c9' id='type-id-157'/>
+      <pointer-type-def type-id='type-id-158' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-159'/>
+      <pointer-type-def type-id='type-id-160' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-161'/>
+      <pointer-type-def type-id='type-id-162' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-163'/>
+      <pointer-type-def type-id='type-id-5' size-in-bits='64' hash='3fd83b2c14ae2f2f' id='type-id-164'/>
+      <pointer-type-def type-id='type-id-81' size-in-bits='64' hash='eed3dd419640fb3b' id='type-id-165'/>
+      <pointer-type-def type-id='type-id-86' size-in-bits='64' hash='41cb11795f8c6220' id='type-id-166'/>
+      <pointer-type-def type-id='type-id-90' size-in-bits='64' hash='7a4647a00aaf1f72' id='type-id-96'/>
+      <pointer-type-def type-id='type-id-96' size-in-bits='64' hash='ebe51ad5cdf44089' id='type-id-167'/>
+      <pointer-type-def type-id='type-id-167' size-in-bits='64' hash='a7c0457d8fe25263' id='type-id-168'/>
+      <pointer-type-def type-id='type-id-93' size-in-bits='64' hash='ed157656bb0ad5c8' id='type-id-169'/>
+      <pointer-type-def type-id='type-id-169' size-in-bits='64' hash='70df4d87798abd36' id='type-id-170'/>
+      <pointer-type-def type-id='type-id-170' size-in-bits='64' hash='a97f2412999ed4db' id='type-id-171'/>
+      <pointer-type-def type-id='type-id-95' size-in-bits='64' hash='e9ab9f6e9c11fea4' id='type-id-99'/>
+      <pointer-type-def type-id='type-id-99' size-in-bits='64' hash='1fc352939e3c0714' id='type-id-172'/>
+      <pointer-type-def type-id='type-id-172' size-in-bits='64' hash='50af1efd128279d4' id='type-id-173'/>
+      <pointer-type-def type-id='type-id-128' size-in-bits='64' hash='3482db52942bead9' id='type-id-9'/>
+      <qualified-type-def type-id='type-id-9' restrict='yes' hash='8984e4c166e562d6' id='type-id-3'/>
+      <pointer-type-def type-id='type-id-105' size-in-bits='64' hash='775b6e061c72ab27' id='type-id-174'/>
+      <qualified-type-def type-id='type-id-174' restrict='yes' hash='b25778f1b7f49a57' id='type-id-8'/>
+      <pointer-type-def type-id='type-id-108' size-in-bits='64' hash='925ad1338878bb49' id='type-id-175'/>
+      <qualified-type-def type-id='type-id-175' restrict='yes' hash='625d51349de39d13' id='type-id-176'/>
+      <pointer-type-def type-id='type-id-92' size-in-bits='64' hash='bd1d889facccead8' id='type-id-177'/>
+      <pointer-type-def type-id='type-id-78' size-in-bits='64' hash='a285db8f38e4ea02' id='type-id-1'/>
+      <pointer-type-def type-id='type-id-91' size-in-bits='64' hash='24d8cca8965ce13e' id='type-id-178'/>
+      <pointer-type-def type-id='type-id-73' size-in-bits='64' hash='f0221758ecf0c0cb' id='type-id-104'/>
+      <pointer-type-def type-id='type-id-179' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-87'/>
+      <pointer-type-def type-id='type-id-180' size-in-bits='64' hash='fd7a63c0c6c822c4' id='type-id-181'/>
+      <pointer-type-def type-id='type-id-182' size-in-bits='64' id='type-id-65'/>
+      <pointer-type-def type-id='type-id-120' size-in-bits='64' id='type-id-63'/>
+      <pointer-type-def type-id='type-id-183' size-in-bits='64' id='type-id-59'/>
+      <pointer-type-def type-id='type-id-184' size-in-bits='64' id='type-id-66'/>
+      <function-decl name='__builtin___memset_chk' mangled-name='__memset_chk' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='__memset_chk' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='__builtin___strcat_chk' mangled-name='__strcat_chk' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='__strcat_chk' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='__builtin_snprintf' mangled-name='snprintf' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='snprintf' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='__builtin_strncpy' mangled-name='strncpy' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='strncpy' hash='7f32ffea222edbe7'>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <pointer-type-def type-id='type-id-185' size-in-bits='64' id='type-id-186'/>
+      <pointer-type-def type-id='type-id-187' size-in-bits='64' id='type-id-188'/>
+      <pointer-type-def type-id='type-id-188' size-in-bits='64' id='type-id-189'/>
+      <pointer-type-def type-id='type-id-190' size-in-bits='64' id='type-id-101'/>
+      <class-decl name='_IO_codecvt' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-182'/>
+      <class-decl name='_IO_marker' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-183'/>
+      <class-decl name='_IO_wide_data' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-184'/>
+      <class-decl name='kmod_ctx' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-185'/>
+      <class-decl name='kmod_module' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-187'/>
+      <class-decl name='re_dfa_t' is-struct='yes' visibility='default' is-declaration-only='yes' id='type-id-190'/>
+      <function-decl name='iscsi_context_log_priority_get' mangled-name='iscsi_context_log_priority_get' filepath='../libopeniscsiusr/context.c' line='31' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_log_priority_get' hash='4443e072e63c20ef'>
+        <parameter type-id='type-id-166'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_context_userdata_get' mangled-name='iscsi_context_userdata_get' filepath='../libopeniscsiusr/context.c' line='33' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_userdata_get' hash='ecb04fb8366d97c7'>
+        <parameter type-id='type-id-166' name='d' filepath='../libopeniscsiusr/context.c' line='33' column='1'/>
+        <return type-id='type-id-67'/>
+      </function-decl>
+      <function-decl name='iscsi_context_new' mangled-name='iscsi_context_new' filepath='../libopeniscsiusr/context.c' line='35' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_new' hash='ecb04fb8366d97c7'>
+        <return type-id='type-id-166'/>
+      </function-decl>
+      <function-decl name='iscsi_context_free' mangled-name='iscsi_context_free' filepath='../libopeniscsiusr/context.c' line='56' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_free' hash='ecb04fb8366d97c7'>
+        <parameter type-id='type-id-166'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_context_log_priority_set' mangled-name='iscsi_context_log_priority_set' filepath='../libopeniscsiusr/context.c' line='67' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_log_priority_set' hash='12e9705548630c9b'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/context.c' line='67' column='1'/>
+        <parameter type-id='type-id-5' name='priority' filepath='../libopeniscsiusr/context.c' line='67' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_context_log_func_set' mangled-name='iscsi_context_log_func_set' filepath='../libopeniscsiusr/context.c' line='73' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_log_func_set' hash='37af5dc4b4f6466b'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/context.c' line='74' column='1'/>
+        <parameter type-id='type-id-87' name='log_func' filepath='../libopeniscsiusr/context.c' line='75' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_context_userdata_set' mangled-name='iscsi_context_userdata_set' filepath='../libopeniscsiusr/context.c' line='83' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_context_userdata_set' hash='ecb04fb8366d97c7'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/context.c' line='83' column='1'/>
+        <parameter type-id='type-id-67' name='userdata' filepath='../libopeniscsiusr/context.c' line='83' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <var-decl name='_DEFAULT_IFACES' type-id='type-id-46' mangled-name='_DEFAULT_IFACES' visibility='default' filepath='../libopeniscsiusr/iface.c' line='65' column='1' elf-symbol-id='_DEFAULT_IFACES'/>
+      <function-decl name='iscsi_iface_hwaddress_get' mangled-name='iscsi_iface_hwaddress_get' filepath='../libopeniscsiusr/iface.c' line='83' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_hwaddress_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_transport_name_get' mangled-name='iscsi_iface_transport_name_get' filepath='../libopeniscsiusr/iface.c' line='84' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_transport_name_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_ipaddress_get' mangled-name='iscsi_iface_ipaddress_get' filepath='../libopeniscsiusr/iface.c' line='85' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_ipaddress_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_netdev_get' mangled-name='iscsi_iface_netdev_get' filepath='../libopeniscsiusr/iface.c' line='86' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_netdev_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_iname_get' mangled-name='iscsi_iface_iname_get' filepath='../libopeniscsiusr/iface.c' line='87' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_iname_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_port_state_get' mangled-name='iscsi_iface_port_state_get' filepath='../libopeniscsiusr/iface.c' line='88' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_port_state_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_port_speed_get' mangled-name='iscsi_iface_port_speed_get' filepath='../libopeniscsiusr/iface.c' line='89' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_port_speed_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_name_get' mangled-name='iscsi_iface_name_get' filepath='../libopeniscsiusr/iface.c' line='90' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_name_get' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='_iscsi_ifaces_get_from_sysfs' mangled-name='_iscsi_ifaces_get_from_sysfs' filepath='../libopeniscsiusr/iface.c' line='289' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='_iscsi_ifaces_get_from_sysfs' hash='a1fc418ebf88f3e0'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/iface.c' line='289' column='1'/>
+        <parameter type-id='type-id-78' name='host_id' filepath='../libopeniscsiusr/iface.c' line='289' column='1'/>
+        <parameter type-id='type-id-168' name='ifaces' filepath='../libopeniscsiusr/iface.c' line='290' column='1'/>
+        <parameter type-id='type-id-1' name='iface_count' filepath='../libopeniscsiusr/iface.c' line='290' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_default_iface_setup' mangled-name='iscsi_default_iface_setup' filepath='../libopeniscsiusr/iface.c' line='335' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_default_iface_setup' hash='4443e072e63c20ef'>
+        <parameter type-id='type-id-166'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_ifaces_get' mangled-name='iscsi_ifaces_get' filepath='../libopeniscsiusr/iface.c' line='763' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_ifaces_get' hash='aa433e8dba75ae55'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/iface.c' line='763' column='1'/>
+        <parameter type-id='type-id-168' name='ifaces' filepath='../libopeniscsiusr/iface.c' line='763' column='1'/>
+        <parameter type-id='type-id-1' name='iface_count' filepath='../libopeniscsiusr/iface.c' line='764' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_ifaces_free' mangled-name='iscsi_ifaces_free' filepath='../libopeniscsiusr/iface.c' line='820' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_ifaces_free' hash='9104dc29b8d5f9fc'>
+        <parameter type-id='type-id-167' name='ifaces' filepath='../libopeniscsiusr/iface.c' line='820' column='1'/>
+        <parameter type-id='type-id-78' name='iface_count' filepath='../libopeniscsiusr/iface.c' line='820' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_is_default_iface' mangled-name='iscsi_is_default_iface' filepath='../libopeniscsiusr/iface.c' line='869' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_is_default_iface' hash='c0de5d3f61e3d084'>
+        <parameter type-id='type-id-96'/>
+        <return type-id='type-id-17'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_dump_config' mangled-name='iscsi_iface_dump_config' filepath='../libopeniscsiusr/iface.c' line='879' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_dump_config' hash='5bedb61988e8886f'>
+        <parameter type-id='type-id-96' name='d' filepath='../libopeniscsiusr/iface.c' line='83' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_print_config' mangled-name='iscsi_iface_print_config' filepath='../libopeniscsiusr/iface.c' line='903' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_print_config' hash='23e143e637fabbeb'>
+        <parameter type-id='type-id-96'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_get' mangled-name='iscsi_iface_get' filepath='../libopeniscsiusr/iface.c' line='909' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_get' hash='fedc989bdda32247'>
+        <parameter type-id='type-id-166'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-167'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_iface_free' mangled-name='iscsi_iface_free' filepath='../libopeniscsiusr/iface.c' line='945' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_iface_free' hash='23e143e637fabbeb'>
+        <parameter type-id='type-id-96'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_strerror' mangled-name='iscsi_strerror' filepath='../libopeniscsiusr/misc.c' line='78' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_strerror' hash='7cffa03161e7e042'>
+        <parameter type-id='type-id-5' name='rc' filepath='../libopeniscsiusr/misc.c' line='78' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_log_priority_str' mangled-name='iscsi_log_priority_str' filepath='../libopeniscsiusr/misc.c' line='87' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_log_priority_str' hash='7cffa03161e7e042'>
+        <parameter type-id='type-id-5' name='rc' filepath='../libopeniscsiusr/misc.c' line='78' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_nodes_get' mangled-name='iscsi_nodes_get' filepath='../libopeniscsiusr/node.c' line='78' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_nodes_get' hash='9bb64de541e68c36'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/node.c' line='78' column='1'/>
+        <parameter type-id='type-id-171' name='nodes' filepath='../libopeniscsiusr/node.c' line='78' column='1'/>
+        <parameter type-id='type-id-1' name='node_count' filepath='../libopeniscsiusr/node.c' line='79' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_nodes_free' mangled-name='iscsi_nodes_free' filepath='../libopeniscsiusr/node.c' line='209' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_nodes_free' hash='9d50c02cc91eb83f'>
+        <parameter type-id='type-id-170' name='nodes' filepath='../libopeniscsiusr/node.c' line='209' column='1'/>
+        <parameter type-id='type-id-78' name='node_count' filepath='../libopeniscsiusr/node.c' line='209' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_node_dump_config' mangled-name='iscsi_node_dump_config' filepath='../libopeniscsiusr/node.c' line='226' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_dump_config' hash='2e7bbdc02cd59c30'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='226' column='1'/>
+        <parameter type-id='type-id-17' name='show_secret' filepath='../libopeniscsiusr/node.c' line='226' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_node_print_config' mangled-name='iscsi_node_print_config' filepath='../libopeniscsiusr/node.c' line='250' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_print_config' hash='dd0c1a8226ea98f7'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='250' column='1'/>
+        <parameter type-id='type-id-17' name='show_secret' filepath='../libopeniscsiusr/node.c' line='250' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_node_conn_is_ipv6' mangled-name='iscsi_node_conn_is_ipv6' filepath='../libopeniscsiusr/node.c' line='257' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_conn_is_ipv6' hash='1cd1472e59cce75b'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='257' column='1'/>
+        <return type-id='type-id-17'/>
+      </function-decl>
+      <function-decl name='iscsi_node_conn_address_get' mangled-name='iscsi_node_conn_address_get' filepath='../libopeniscsiusr/node.c' line='263' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_conn_address_get' hash='3b3abfb905a59c6f'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='263' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_node_conn_port_get' mangled-name='iscsi_node_conn_port_get' filepath='../libopeniscsiusr/node.c' line='269' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_conn_port_get' hash='24b28c15fc28e536'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='269' column='1'/>
+        <return type-id='type-id-78'/>
+      </function-decl>
+      <function-decl name='iscsi_node_tpgt_get' mangled-name='iscsi_node_tpgt_get' filepath='../libopeniscsiusr/node.c' line='275' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_tpgt_get' hash='e185fe2a94c57e9e'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='275' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_node_target_name_get' mangled-name='iscsi_node_target_name_get' filepath='../libopeniscsiusr/node.c' line='281' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_target_name_get' hash='3b3abfb905a59c6f'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='263' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_node_iface_name_get' mangled-name='iscsi_node_iface_name_get' filepath='../libopeniscsiusr/node.c' line='287' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_iface_name_get' hash='3b3abfb905a59c6f'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='263' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_node_portal_get' mangled-name='iscsi_node_portal_get' filepath='../libopeniscsiusr/node.c' line='293' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_node_portal_get' hash='3b3abfb905a59c6f'>
+        <parameter type-id='type-id-169' name='node' filepath='../libopeniscsiusr/node.c' line='263' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_sid_get' mangled-name='iscsi_session_sid_get' filepath='../libopeniscsiusr/session.c' line='87' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_sid_get' hash='579526e457ab91ec'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='87' column='1'/>
+        <return type-id='type-id-78'/>
+      </function-decl>
+      <function-decl name='iscsi_session_persistent_address_get' mangled-name='iscsi_session_persistent_address_get' filepath='../libopeniscsiusr/session.c' line='88' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_persistent_address_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_persistent_port_get' mangled-name='iscsi_session_persistent_port_get' filepath='../libopeniscsiusr/session.c' line='89' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_persistent_port_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_target_name_get' mangled-name='iscsi_session_target_name_get' filepath='../libopeniscsiusr/session.c' line='90' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_target_name_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_username_get' mangled-name='iscsi_session_username_get' filepath='../libopeniscsiusr/session.c' line='91' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_username_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_password_get' mangled-name='iscsi_session_password_get' filepath='../libopeniscsiusr/session.c' line='92' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_password_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_username_in_get' mangled-name='iscsi_session_username_in_get' filepath='../libopeniscsiusr/session.c' line='93' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_username_in_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_password_in_get' mangled-name='iscsi_session_password_in_get' filepath='../libopeniscsiusr/session.c' line='94' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_password_in_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_recovery_tmo_get' mangled-name='iscsi_session_recovery_tmo_get' filepath='../libopeniscsiusr/session.c' line='95' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_recovery_tmo_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_lu_reset_tmo_get' mangled-name='iscsi_session_lu_reset_tmo_get' filepath='../libopeniscsiusr/session.c' line='96' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_lu_reset_tmo_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_tgt_reset_tmo_get' mangled-name='iscsi_session_tgt_reset_tmo_get' filepath='../libopeniscsiusr/session.c' line='97' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_tgt_reset_tmo_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_abort_tmo_get' mangled-name='iscsi_session_abort_tmo_get' filepath='../libopeniscsiusr/session.c' line='98' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_abort_tmo_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_tpgt_get' mangled-name='iscsi_session_tpgt_get' filepath='../libopeniscsiusr/session.c' line='99' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_tpgt_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_address_get' mangled-name='iscsi_session_address_get' filepath='../libopeniscsiusr/session.c' line='100' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_address_get' hash='a1d3a37ce9666e69'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='88' column='1'/>
+        <return type-id='type-id-142'/>
+      </function-decl>
+      <function-decl name='iscsi_session_port_get' mangled-name='iscsi_session_port_get' filepath='../libopeniscsiusr/session.c' line='101' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_port_get' hash='de7c081cd82fce0d'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='89' column='1'/>
+        <return type-id='type-id-81'/>
+      </function-decl>
+      <function-decl name='iscsi_session_iface_get' mangled-name='iscsi_session_iface_get' filepath='../libopeniscsiusr/session.c' line='102' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_iface_get' hash='cab9172d6c83bbf7'>
+        <parameter type-id='type-id-99' name='d' filepath='../libopeniscsiusr/session.c' line='102' column='1'/>
+        <return type-id='type-id-96'/>
+      </function-decl>
+      <function-decl name='_iscsi_session_get' mangled-name='_iscsi_session_get' filepath='../libopeniscsiusr/session.c' line='104' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='_iscsi_session_get' hash='15e249d3a832d741'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/session.c' line='104' column='1'/>
+        <parameter type-id='type-id-78' name='sid' filepath='../libopeniscsiusr/session.c' line='104' column='1'/>
+        <parameter type-id='type-id-172' name='se' filepath='../libopeniscsiusr/session.c' line='105' column='1'/>
+        <parameter type-id='type-id-17' name='verbose' filepath='../libopeniscsiusr/session.c' line='105' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_session_get' mangled-name='iscsi_session_get' filepath='../libopeniscsiusr/session.c' line='249' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_get' hash='12c10953bcc24836'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/session.c' line='249' column='1'/>
+        <parameter type-id='type-id-78' name='sid' filepath='../libopeniscsiusr/session.c' line='249' column='1'/>
+        <parameter type-id='type-id-172' name='se' filepath='../libopeniscsiusr/session.c' line='250' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_sessions_get' mangled-name='iscsi_sessions_get' filepath='../libopeniscsiusr/session.c' line='254' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_sessions_get' hash='b536695672b604b2'>
+        <parameter type-id='type-id-166' name='ctx' filepath='../libopeniscsiusr/session.c' line='254' column='1'/>
+        <parameter type-id='type-id-173' name='sessions' filepath='../libopeniscsiusr/session.c' line='255' column='1'/>
+        <parameter type-id='type-id-1' name='session_count' filepath='../libopeniscsiusr/session.c' line='256' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='iscsi_session_free' mangled-name='iscsi_session_free' filepath='../libopeniscsiusr/session.c' line='314' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_session_free' hash='26ffb03b58f8619b'>
+        <parameter type-id='type-id-99' name='se' filepath='../libopeniscsiusr/session.c' line='314' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='iscsi_sessions_free' mangled-name='iscsi_sessions_free' filepath='../libopeniscsiusr/session.c' line='321' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='iscsi_sessions_free' hash='79c2a3879ff1804a'>
+        <parameter type-id='type-id-172' name='ses' filepath='../libopeniscsiusr/session.c' line='321' column='1'/>
+        <parameter type-id='type-id-78' name='se_count' filepath='../libopeniscsiusr/session.c' line='321' column='1'/>
+        <return type-id='type-id-10'/>
+      </function-decl>
+      <function-decl name='_sysfs_prop_get_u8' mangled-name='_sysfs_prop_get_u8' filepath='../libopeniscsiusr/sysfs.c' line='107' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='_sysfs_prop_get_u8' hash='07b846efbeb6d53a'>
+        <parameter type-id='type-id-166'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-178'/>
+        <parameter type-id='type-id-91'/>
+        <parameter type-id='type-id-17'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <function-decl name='_sysfs_prop_get_u16' mangled-name='_sysfs_prop_get_u16' filepath='../libopeniscsiusr/sysfs.c' line='108' column='1' visibility='default' binding='global' size-in-bits='64' elf-symbol-id='_sysfs_prop_get_u16' hash='550a84d4d2026e41'>
+        <parameter type-id='type-id-166'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-177'/>
+        <parameter type-id='type-id-92'/>
+        <parameter type-id='type-id-17'/>
+        <return type-id='type-id-5'/>
+      </function-decl>
+      <type-decl name='variadic parameter type' id='type-id-191'/>
+      <type-decl name='void' id='type-id-10'/>
+      <pointer-type-def type-id='type-id-10' id='type-id-67'/>
+      <function-type size-in-bits='64' hash='6d32f058d2626518' id='type-id-158'>
+        <parameter type-id='type-id-146' name='dir' filepath='../libopeniscsiusr/misc.c' line='123' column='1'/>
+        <return type-id='type-id-5'/>
+      </function-type>
+      <function-type size-in-bits='64' hash='cf4d7c67e82cdd35' id='type-id-160'>
+        <parameter type-id='type-id-147'/>
+        <parameter type-id='type-id-147'/>
+        <return type-id='type-id-5'/>
+      </function-type>
+      <function-type size-in-bits='64' hash='e9ea91a7eab8302c' id='type-id-162'>
+        <parameter type-id='type-id-188'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-67'/>
+        <return type-id='type-id-5'/>
+      </function-type>
+      <function-type size-in-bits='64' hash='e52eada0b9a51faa' id='type-id-179'>
+        <parameter type-id='type-id-166'/>
+        <parameter type-id='type-id-5'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-5'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-142'/>
+        <parameter type-id='type-id-134'/>
+        <return type-id='type-id-10'/>
+      </function-type>
+      <function-type size-in-bits='64' hash='19a1d02fa5635f5c' id='type-id-180'>
+        <parameter type-id='type-id-188'/>
+        <parameter type-id='type-id-17'/>
+        <parameter type-id='type-id-142'/>
+        <return type-id='type-id-10'/>
+      </function-type>
+    </abi-instr>
+  </abi-corpus>
+  <abi-corpus version='2.4' path='libiscsi.so.0' architecture='elf-amd-x86_64' soname='libiscsi.so.0'>
+    <elf-needed>
+      <dependency name='libopeniscsiusr.so.0'/>
+      <dependency name='libkmod.so.2'/>
+      <dependency name='libcrypto.so.3'/>
+      <dependency name='libc.so.6'/>
+    </elf-needed>
+    <elf-function-symbols>
+      <elf-symbol name='libiscsi_cleanup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_discover_firmware' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_discover_sendtargets' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_get_error_string' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_get_firmware_initiator_name' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_get_firmware_network_config' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_get_session_info_by_id' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_get_session_infos' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_init' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_get_auth' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_get_parameter' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_login' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_logout' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_set_auth' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_node_set_parameter' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+      <elf-symbol name='libiscsi_verify_auth_info' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='yes'/>
+    </elf-function-symbols>
+    <undefined-elf-function-symbols>
+      <elf-symbol name='EVP_DigestFinal_ex' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_DigestInit_ex' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_DigestUpdate' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_MD_CTX_free' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_MD_CTX_new' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_md5' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_sha1' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='EVP_sha256' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='RAND_bytes' version='OPENSSL_3.0.0' is-default-version='yes' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__ctype_b_loc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__cxa_finalize' type='func-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__errno_location' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__fprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_sscanf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_strtol' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__isoc23_strtoul' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__memcpy_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__memset_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__printf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__read_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__snprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__sprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__stack_chk_fail' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__strcat_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__strcpy_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__strlcat_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__strlcpy_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__vsnprintf_chk' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='access' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='alarm' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='alphasort' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='bind' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='calloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='clearerr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='close' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='closedir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='connect' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='exit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fclose' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fcntl' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='ferror' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fgets' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fopen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fread' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='free' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='freeaddrinfo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fseek' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='fwrite' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='gai_strerror' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getaddrinfo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getenv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getnameinfo' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getpid' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getrlimit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='getsockopt' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='gettimeofday' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='glob' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='globfree' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='if_freenameindex' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='if_nameindex' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='ioctl' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_load_resources' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_new_from_name' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_probe_insert_module' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_module_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_new' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='kmod_unref' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='link' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='lstat' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='malloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memmove' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='memset' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='mkdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='nftw' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='open' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='opendir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='poll' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='qsort' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='rand' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='read' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='readdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='readlink' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='realloc' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='recv' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='recvmsg' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='rmdir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='scandir' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sendmsg' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setrlimit' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='setsockopt' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sigaction' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='sleep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='snprintf' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='socket' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stat' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcasecmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strcpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strdup' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strerror' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strlen' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncmp' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strncpy' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strrchr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strsep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='strstr' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='symlink' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='system' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='unlink' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='usleep' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='write' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='writev' type='func-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-function-symbols>
+    <undefined-elf-variable-symbols>
+      <elf-symbol name='_ITM_deregisterTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='_ITM_registerTMCloneTable' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='__gmon_start__' type='no-type' binding='weak-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stderr' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdin' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+      <elf-symbol name='stdout' type='object-type' binding='global-binding' visibility='default-visibility' is-defined='no'/>
+    </undefined-elf-variable-symbols>
+  </abi-corpus>
+</abi-corpus-group>
